@@ -104,7 +104,8 @@ class SchemaParser:
         return SchemaConfig(
             fields=fields,
             record_count=record_count,
-            industry=industry
+            industry=industry,
+            output_format='json'  # Default to JSON to match CLI default
         )
     
     @staticmethod
