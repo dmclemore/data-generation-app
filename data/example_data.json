@@ -1,0 +1,5002 @@
+[
+	{
+		"subject": "Request for Manufacturing Quote",
+		"message": "Hi, I would like a quote for 100 units of your product X. Please let me know the pricing and lead time.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are looking to establish a partnership with your company for some projects. Please contact me for details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We are facing issues with our machinery and need urgent assistance. Can you provide support?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Dear user, please verify your account details to continue receiving our services. Your immediate action is needed!",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "I placed a large order last week but have not received confirmation. Can you expedite?",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Inquiry",
+		"message": "Could you provide more information on your manufacturing capabilities for custom parts?",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Pricing",
+		"message": "I'm interested in placing a bulk order for 500 units. What discounts can you offer?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Manufacturing Equipment Inquiry",
+		"message": "I am looking for quick delivery on some equipment. Can you assist with this?",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I recently bought from you and wanted to share my feedback. Let me know if you\u2019re interested.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "We have an innovative project and would like to discuss possible collaboration. Please reply at your convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Can you send me a digital copy of your product catalog? I'm interested in reviewing it.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Supplier Inquiry",
+		"message": "We are interested in becoming a supplier for your company. What are the requirements?",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Inquiry",
+		"message": "I need information on shipping options for my recent order. Please assist!",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Partnership Proposal",
+		"message": "We have a lucrative partnership opportunity that could benefit both our companies. Please respond ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Lead Time Inquiry",
+		"message": "What is the typical lead time for your products? We are planning a project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Exclusive Offer on Materials",
+		"message": "We have a limited-time offer for top-quality materials at unbelievable prices. Interested?",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Control Questions",
+		"message": "Can you explain your quality control processes? I'm keen to understand better.",
+		"is_spam": false
+	},
+	{
+		"subject": "Payment Issue",
+		"message": "I\u2019m having trouble processing my payment for my last order. Please help!",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation Needed",
+		"message": "I need to confirm a large order as soon as possible to avoid production delays!",
+		"is_spam": true
+	},
+	{
+		"subject": "Sustainability Practices Inquiry",
+		"message": "I am interested in your sustainability practices in manufacturing. Can you provide some details?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "There seems to be an issue with my account that needs urgent attention. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Interested in Your Services",
+		"message": "I would like to know more about your manufacturing services and pricing.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We are considering a partnership and would like your input on potential collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Specifications",
+		"message": "Could you send me the technical specifications for your latest product line?",
+		"is_spam": false
+	},
+	{
+		"subject": "Scrap Rate Reductions",
+		"message": "We are looking for solutions to reduce our scrap rates. Can you assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "Quick Question About Machinery",
+		"message": "I have a quick question regarding the machinery you manufacture. Can someone get back to me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "I saw your promotional offer and would like to know more. Can you provide details?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Inquiry",
+		"message": "I require technical support for some equipment that is malfunctioning. Please contact me.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Inquiry",
+		"message": "I heard about your new product launch. Can you provide more details?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Inquiry",
+		"message": "We need to resolve a payment issue immediately. Can you assist with this?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Custom Manufacturing",
+		"message": "I am interested in custom manufacturing solutions. Can you provide options?",
+		"is_spam": false
+	},
+	{
+		"subject": "Manufacturing Process Inquiry",
+		"message": "Could you explain your manufacturing processes? I'm researching for a project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Vendor Opportunities",
+		"message": "I would like to explore vendor opportunities with your company.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Certifications",
+		"message": "Can you provide information on the certifications your company holds?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Cancellation Request",
+		"message": "I need to cancel my recent order due to unforeseen circumstances. How do I proceed?",
+		"is_spam": false
+	},
+	{
+		"subject": "Quality Assurance Inquiry",
+		"message": "Can you explain your quality assurance practices to me? I'm interested in how you maintain standards.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Product Availability",
+		"message": "I need to know if a specific product is available for immediate shipping. Please respond ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Service",
+		"message": "I wanted to provide feedback on my recent experience with your service. Please contact me.",
+		"is_spam": false
+	},
+	{
+		"subject": "General Inquiry",
+		"message": "Could you send me more information about your company and services?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "I am reaching out to discuss a potential partnership that could be beneficial for both parties.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Invoice",
+		"message": "Can you send me an invoice for my recent order? I need it for my records.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Equipment Repair Needed",
+		"message": "Our equipment is down and we need repair services immediately. Can you help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Special Pricing Request",
+		"message": "I'm looking for special pricing on bulk orders. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Verification",
+		"message": "Your account needs verification to continue using our services. Act now to avoid suspension!",
+		"is_spam": true
+	},
+	{
+		"subject": "Sourcing Inquiry",
+		"message": "I am interested in sourcing components from your company. What is your process?",
+		"is_spam": false
+	},
+	{
+		"subject": "Follow-Up on Proposal",
+		"message": "I wanted to follow up on the proposal I sent last week. Any updates?",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Purchase Inquiry",
+		"message": "We are considering a bulk purchase and would like to discuss pricing options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Shipping Confirmation",
+		"message": "I need immediate confirmation on my shipping details for a large order. Please reply quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Process Details",
+		"message": "Can you provide details on your manufacturing processes and timelines?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Discussion",
+		"message": "I would like to discuss a potential partnership that could drive both our businesses forward.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Production Capabilities",
+		"message": "Can you inform me about your production capabilities for high-volume orders?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation Needed",
+		"message": "I placed a large order and need confirmation to proceed with production. Please respond ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Standards",
+		"message": "Could you provide details on the manufacturing standards your company follows?",
+		"is_spam": false
+	},
+	{
+		"subject": "Follow-Up on Technical Support",
+		"message": "I wanted to follow up on my request for technical support. Any updates?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quote on Custom Parts",
+		"message": "Hello, we are looking to get a quote for custom machined parts for our upcoming project. Please provide pricing and lead times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Manufacturing Capabilities",
+		"message": "Can you provide details on your manufacturing capabilities? We are exploring potential partners for our new product line.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in exploring potential partnership opportunities. Please send more information regarding your services.",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "I placed a large order recently, but I have not received confirmation. Can you check the status of my order? It\u2019s urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I am experiencing issues with a piece of equipment. Can you provide technical support? Thanks!",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your system detected a problem with my account. Please verify my details to avoid service interruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Process Details",
+		"message": "Could you send me information about your manufacturing processes? I'm particularly interested in your quality control measures.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "I have a business proposal that could be mutually beneficial. Could we schedule a call to discuss?",
+		"is_spam": true
+	},
+	{
+		"subject": "Get Support for Equipment",
+		"message": "We need immediate support for our production line equipment. It\u2019s causing delays in our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "Hi, we are interested in placing a bulk order. Can you provide your pricing structure and any discounts available?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Update Required",
+		"message": "There seems to be an issue with my recent order. Please update my account information at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Information on Lean Manufacturing",
+		"message": "Can you share insights on your lean manufacturing practices? We're looking to implement similar strategies.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "We are interested in collaborating on a new project. Please let us know your availability for a discussion.",
+		"is_spam": true
+	},
+	{
+		"subject": "Simple Inquiry About Lead Times",
+		"message": "What are your typical lead times for production? We\u2019d like to plan our schedule accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Question About Equipment Efficiency",
+		"message": "Can you provide data on your equipment efficiency metrics? We are evaluating potential suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "I came across a promotional offer regarding your services. Can you provide more details?",
+		"is_spam": true
+	},
+	{
+		"subject": "Looking for Manufacturing Support",
+		"message": "We need assistance with our manufacturing process to improve OEE. Can you help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Status Inquiry",
+		"message": "Can you update me on my recent order status? I need this information to proceed with our project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Joint Venture",
+		"message": "We\u2019re considering a joint venture in manufacturing. Let\u2019s discuss potential synergies.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Could you send me your latest product catalog? I\u2019m interested in reviewing your offerings.",
+		"is_spam": false
+	},
+	{
+		"subject": "Technical Specification Request",
+		"message": "I need the technical specifications for your machinery. It's critical for our evaluation process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation Needed",
+		"message": "I have urgent shipping needs for a recent order. Please confirm the shipping details immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Quality Assurance Practices",
+		"message": "Can you explain your quality assurance practices? We need this information for our compliance checks.",
+		"is_spam": false
+	},
+	{
+		"subject": "Fake Urgent Partnership Offer",
+		"message": "We have an urgent partnership proposal that guarantees high returns. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for CNC Machining Quote",
+		"message": "Hello, I'm looking for a quote on CNC machining services for a new project. Please advise.",
+		"is_spam": false
+	},
+	{
+		"subject": "Important Order Processing Update",
+		"message": "There seems to be a delay in processing my order. I require confirmation on the status as soon as possible!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Scrap Rates",
+		"message": "What are your scrap rates for your products? This information is crucial for our analysis.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Engineering Support",
+		"message": "We are facing engineering challenges with our production. Can your team assist us?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration Discussion",
+		"message": "I\u2019d like to discuss potential collaboration opportunities. Can we set up a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Assistance Required",
+		"message": "I need technical assistance with one of your products. Can someone reach out to me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry for New Product Launch",
+		"message": "Can you provide details about your new product launch? We\u2019re interested in potential procurement.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Equipment Request",
+		"message": "We urgently need to order equipment for our production line. Please expedite the process!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Industry Insights",
+		"message": "What insights can you share about the latest trends in manufacturing? I'm looking to stay informed.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Required",
+		"message": "Please verify my account as there are discrepancies detected. It\u2019s very important.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Manufacturing Facilities",
+		"message": "Could you give me an overview of your manufacturing facilities? We are considering a site visit.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal Submission",
+		"message": "I would like to submit a proposal for a partnership that could benefit both of our companies. Awaiting your response.",
+		"is_spam": true
+	},
+	{
+		"subject": "Get Support for Production Issues",
+		"message": "We\u2019re facing production issues and require immediate assistance. Please contact me back.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quote on Bulk Materials",
+		"message": "Could you please provide a quote for bulk materials? We\u2019re looking to place a large order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Access Required",
+		"message": "I can\u2019t access my account and need to place an order. Please assist me urgently!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Production Capacity",
+		"message": "What is your current production capacity? We need to align our schedules with your output.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in potential partnerships in manufacturing. Please reply with your interest.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Questions About Your Services",
+		"message": "I have some technical questions regarding your services. Can someone assist me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Brochure",
+		"message": "Can you send me a brochure of your products? I would like to review them for potential orders.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity Inquiry",
+		"message": "I\u2019m looking to explore collaboration opportunities with your company. Please let me know!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Product Warranty",
+		"message": "What are the warranty terms for your products? This is important for our purchasing decision.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Confirmation Required",
+		"message": "I need confirmation for my recent order. There are issues with payment processing.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Performance Data",
+		"message": "Can you share data on the performance of your equipment? It\u2019s essential for our analysis.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request for Manufacturing Details",
+		"message": "I need urgent details regarding your manufacturing processes. Please respond ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Manufacturing Services",
+		"message": "Can you provide details about your custom manufacturing services? We are interested in placing an order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Strategic Alliance",
+		"message": "I\u2019d like to propose a strategic alliance that could benefit both parties. Please contact me.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Price List",
+		"message": "Could you send me your current price list? I\u2019m considering a large order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Technical Support for Equipment",
+		"message": "We need technical support for one of your machines. Can you send someone to help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Security Alert",
+		"message": "I received a security alert regarding my account. Please verify and confirm my account details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Production Process",
+		"message": "Can you provide an overview of your production process? We are evaluating suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Processing Alert",
+		"message": "There\u2019s an urgent issue with my order processing. Please respond immediately to avoid delays.",
+		"is_spam": true
+	},
+	{
+		"subject": "Question About Delivery Times",
+		"message": "What are your delivery times like? We need to ensure timely arrival for our orders.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry for Joint Projects",
+		"message": "We are exploring joint projects and would like to discuss potential partnership opportunities.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Hello, I would like to request a quote for 500 units of your latest product. Please include shipping costs to New York. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in exploring potential partnership opportunities. Our company specializes in logistics and we believe we can enhance your distribution capabilities. Please get back to us.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "Hi, we're experiencing issues with one of your machines. It keeps shutting down unexpectedly. Can someone assist us?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Dear user, to ensure uninterrupted service, please confirm your account details. Failure to do so may result in service interruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Urgent Order Processing",
+		"message": "We need to place an urgent order for 1000 units of your product but are facing issues with payment methods. Please assist!",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Inquiry",
+		"message": "What are the lead times for your custom manufacturing services? We're looking to place a large order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "I represent a startup looking to collaborate with established manufacturers. Please let me know if you are interested in discussing this further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Assurance Questions",
+		"message": "Can you provide details about your quality assurance processes? We are looking to ensure compliance with industry standards.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "We have a promotional offer for your company that could save you a lot on your next order. Please contact us for details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Product Specifications",
+		"message": "Could you send me the specifications for your latest machinery? We are looking to upgrade our equipment.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "To enhance your experience, please verify your account information immediately. We have exciting updates for you!",
+		"is_spam": true
+	},
+	{
+		"subject": "Production Capacity Inquiry",
+		"message": "What is your current production capacity? We are planning a project that may require your services.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "We have an urgent payment issue related to our last order and need immediate assistance to resolve it.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Catalog",
+		"message": "Can you send me your latest product catalog? I'm interested in reviewing your offerings.",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Product",
+		"message": "I recently purchased one of your products, and I have some feedback that might be useful for future improvements.",
+		"is_spam": false
+	},
+	{
+		"subject": "Sponsorship Proposal",
+		"message": "We are looking for sponsors for an upcoming industry event and would love to discuss potential opportunities with you.",
+		"is_spam": true
+	},
+	{
+		"subject": "Shipping Inquiry",
+		"message": "Can you provide an update on the shipping status of my order? It was supposed to arrive last week.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Discussion",
+		"message": "I'm interested in discussing how our companies can work together on future projects. Please let me know your availability.",
+		"is_spam": true
+	},
+	{
+		"subject": "Defective Product Report",
+		"message": "We received a defective unit from our last order. How do we proceed with returns?",
+		"is_spam": false
+	},
+	{
+		"subject": "Contract Terms Request",
+		"message": "Could you send me the terms of your contract for manufacturing services? We are evaluating options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation",
+		"message": "I need to confirm an urgent order but am having trouble accessing my account. Can you help?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Services",
+		"message": "What services do you offer in terms of custom manufacturing? I'm interested in learning more.",
+		"is_spam": false
+	},
+	{
+		"subject": "Investment Opportunity",
+		"message": "We are looking for investors in our new manufacturing project and believe your company could be a great fit. Let's discuss further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Samples",
+		"message": "Can I request samples of your products before placing a larger order? I want to ensure quality.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Cancellation Request",
+		"message": "I need to cancel my recent order due to unforeseen circumstances. Please confirm the cancellation process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Collaboration",
+		"message": "We have a unique collaboration proposal that could benefit both our companies. Please reply to discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Specifications Needed",
+		"message": "Please send the technical specifications for your machinery. We need to compare it with our existing equipment.",
+		"is_spam": false
+	},
+	{
+		"subject": "Special Offer Inquiry",
+		"message": "We have a special offer for your company that could greatly reduce your costs. Let us know if you're interested.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Availability",
+		"message": "Can you tell me if the XYZ model is currently in stock? I need it for a project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Quality Control Inquiry",
+		"message": "I'm interested in understanding your quality control measures. Could you provide detailed information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Immediate Response Required",
+		"message": "We need an immediate response regarding our order issue. It\u2019s critical for our production schedule.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Bulk Pricing",
+		"message": "What are your bulk pricing options for orders over 1000 units? We're looking to place a large order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration",
+		"message": "We're exploring potential collaborations with manufacturers like you. Could we set up a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Delivery Schedule Inquiry",
+		"message": "What is the delivery schedule for our last order? It's critical to our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Product Demo",
+		"message": "I would like to schedule a demo of your manufacturing equipment. Please let me know available times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Interest",
+		"message": "I represent a company in need of manufacturing partners. We would like to discuss potential collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Request",
+		"message": "We're having issues with our latest order and need technical support as soon as possible.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Lead Time",
+		"message": "What is the lead time for custom orders? We're considering placing a significant order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Launch Inquiry",
+		"message": "Can you tell me when your new product will launch? I'm eager to know more details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Confirmation",
+		"message": "I need to confirm an urgent payment for an order, but I can't access my account. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Supply Chain Solutions",
+		"message": "We are looking for supply chain solutions and believe your company can provide valuable insights. Let's connect.",
+		"is_spam": true
+	},
+	{
+		"subject": "Warranty Information Request",
+		"message": "Could you send me details about your warranty policies for your products? We want to ensure coverage.",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Return Process",
+		"message": "How do I initiate a return for a defective product? I need to resolve this quickly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We have a proposal that could enhance our operational efficiency together. Please let me know if you're interested.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Standards Inquiry",
+		"message": "What quality standards do your products meet? We need to verify compliance for our supply chain.",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "What discounts do you offer for bulk orders? We're planning a large purchase soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "For security reasons, please verify your account information immediately to avoid service interruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Supply Chain Partnership",
+		"message": "We are looking to develop a supply chain partnership with manufacturers and would like to discuss options.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Comparison Inquiry",
+		"message": "Can you provide a comparison of your products versus competitors? We're evaluating options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Supply Request",
+		"message": "We have an urgent need for supplies and would like to discuss expedited shipping options.",
+		"is_spam": true
+	},
+	{
+		"subject": "Custom Machinery Inquiry",
+		"message": "What options do you have for custom machinery? We are looking for specific features.",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I wanted to provide feedback on my recent purchase and discuss a few concerns.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Pricing Information",
+		"message": "Hello, could you provide me with the pricing details for your manufacturing services? We are looking to place a large order soon. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in exploring potential partnership opportunities with your company. Please get back to us at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "We have an urgent issue regarding our recent order. Please confirm that you can ship our products by tomorrow, or we will have to look for alternatives.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Request",
+		"message": "I am having trouble with one of your machines. It keeps shutting down unexpectedly. Can you send a technician to assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry about Lean Manufacturing Solutions",
+		"message": "I would like to know how your company implements lean manufacturing principles. Are there specific tools you recommend?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Dear team, I received a notification that my account details need updating immediately to avoid suspension. Please confirm.",
+		"is_spam": true
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "I am looking to place a bulk order for widgets and would like to know the discount rates available. Thanks!",
+		"is_spam": false
+	},
+	{
+		"subject": "Quality Control Process Inquiry",
+		"message": "Can you detail your quality control processes? It's critical for our assessment before we move forward.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Shipping Confirmation Needed",
+		"message": "We are awaiting shipping confirmation for our last order. Please respond ASAP to avoid delays!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Can you send me your latest product catalog? We are exploring options for our upcoming project.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Machine Inquiry",
+		"message": "I'm interested in purchasing a new CNC machine. What models do you recommend for small to medium production?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We have a unique proposal that could benefit both our companies. Let's discuss potential synergies. Looking forward to your reply.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Order",
+		"message": "I wanted to provide feedback on my recent order experience. The quality was excellent, but the delivery was delayed.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "I saw your promotional offer online. Can you provide more details? We're looking to make a decision soon!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Specifications",
+		"message": "Could you provide the technical specifications for your latest product line? This is crucial for our engineering team.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Issue",
+		"message": "We are experiencing a payment issue with our recent order. Please assist us immediately to resolve this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Production Capacity Inquiry",
+		"message": "What is your current production capacity? We need to know if you can handle our requirements.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Dear User, please update your account information immediately to ensure continued access to our services.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote",
+		"message": "Can you provide a quote for 500 units of your latest product? We're looking to finalize our supplier soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry on Cycle Times",
+		"message": "What are the typical cycle times for your manufacturing processes? This is a key factor for our project timeline.",
+		"is_spam": false
+	},
+	{
+		"subject": "Supply Chain Partnership",
+		"message": "We are looking for a supply chain partner to enhance our efficiency. Can we schedule a call to discuss?",
+		"is_spam": true
+	},
+	{
+		"subject": "Warranty Support Request",
+		"message": "I need support regarding the warranty of my recent purchase. Can someone assist me with this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Product Quality",
+		"message": "I wanted to commend your team on the recent product quality. It's been exceptional! Keep up the great work.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Confirmation Required",
+		"message": "I need an immediate confirmation for my order placed last week, or we will have to reconsider our options.",
+		"is_spam": true
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We believe we could create a mutually beneficial partnership. Please let us know your thoughts!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "Can I request samples of your products for evaluation? This will help in our decision-making process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Bulk Pricing",
+		"message": "I am looking to buy in bulk and would like to know your pricing tiers. Thank you.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Product Reorder Needed",
+		"message": "We need to reorder our products urgently due to high demand. Please expedite the process!",
+		"is_spam": true
+	},
+	{
+		"subject": "Machine Maintenance Inquiry",
+		"message": "What are your recommendations for maintaining the machines we purchased? Any specific guidelines?",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback Request",
+		"message": "Can I provide feedback on the service we received? I think it would be beneficial for your team.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Inquiry",
+		"message": "I need assistance with my account services as I received a suspicious email. Please confirm.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry about Production Rates",
+		"message": "What are your current production rates? We're looking to optimize our supply chain.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Partnership Proposal",
+		"message": "I have an urgent proposal that requires your immediate attention. Please reply soon!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Catalog",
+		"message": "Could you send me your latest catalog of manufacturing equipment? We are looking to upgrade our machinery.",
+		"is_spam": false
+	},
+	{
+		"subject": "Technical Assistance Needed",
+		"message": "I need technical assistance with a machine we purchased. It's not functioning as expected.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry on Production Efficiency",
+		"message": "Could you share insights on how your company maximizes production efficiency? This is vital for our strategy.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Supplier Introduction",
+		"message": "We are a new supplier looking to partner with manufacturing firms like yours. Let me know if you're interested!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Delivery Status",
+		"message": "I would like to check the delivery status of my recent order. Please provide an update.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Cancellation Request",
+		"message": "We need to cancel our order placed last week due to unforeseen circumstances. Please confirm the cancellation.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Assurance Inquiry",
+		"message": "Can you explain your quality assurance processes? We want to ensure compliance with our standards.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Need Immediate Assistance",
+		"message": "We need immediate assistance with our ongoing order. This is critical for our production line.",
+		"is_spam": true
+	},
+	{
+		"subject": "Custom Manufacturing Services",
+		"message": "Do you offer custom manufacturing services? We have specific requirements for an upcoming project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "I received an email stating that I need to verify my account to prevent it from being deactivated. Please advise.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Inquiry",
+		"message": "Could you provide information on the latest products available? We are interested in exploring new options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Supply Chain Efficiency Inquiry",
+		"message": "How do you ensure supply chain efficiency? We are looking for partners who can help improve our processes.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Collaboration",
+		"message": "We would like to explore collaboration opportunities in manufacturing. Please let us know if you're interested.",
+		"is_spam": true
+	},
+	{
+		"subject": "General Inquiry",
+		"message": "I have a general inquiry regarding your services and would appreciate any information you can provide.",
+		"is_spam": false
+	},
+	{
+		"subject": "Machine Repair Request",
+		"message": "We need urgent repair services for one of your machines. It's critical for our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation",
+		"message": "We need an urgent confirmation on our latest order to proceed with our project timeline. Please respond ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Partnership Proposal Submission",
+		"message": "I am submitting a proposal for a potential partnership. Please review and get back to me.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Standards Inquiry",
+		"message": "Can you provide details on your quality standards for manufacturing? This is important for compliance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Product Issue",
+		"message": "We are facing an urgent issue with a product we received. Please assist us in resolving it quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Process Details",
+		"message": "Could you share details about your manufacturing processes? We are interested in understanding your capabilities.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Alert",
+		"message": "Your account requires immediate attention due to unusual activity. Please verify your information.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Export Capabilities",
+		"message": "What are your export capabilities? We are looking to expand our supply chain globally.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Partnership Discussion",
+		"message": "We believe we have an urgent partnership opportunity that could be mutually beneficial. Please contact us soon!",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Improvement Feedback",
+		"message": "I have some suggestions for improving your product line. Would love to discuss further!",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Issue",
+		"message": "There\u2019s a shipping issue with our latest order. Please respond urgently to resolve this matter!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quotation on Industrial Parts",
+		"message": "I need a detailed quote for 100 units of your industrial components. Please include shipping costs to New York.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Your Manufacturing Process",
+		"message": "Can you provide more details about your lean manufacturing practices? We're looking to optimize our processes.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Processing Issue",
+		"message": "I placed an order last week and haven't received confirmation. Please check the status ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in establishing a partnership for bulk purchasing. Let me know if you're open to discussing this further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Support Needed for Equipment Issue",
+		"message": "Our machine has been malfunctioning, and we need urgent support. Can you send someone to assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Inquiry",
+		"message": "I'm interested in your latest product line. Please send me the specifications and pricing.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Update",
+		"message": "Your account requires urgent verification to avoid interruption of service. Please click the link to verify.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote for Custom Manufacturing",
+		"message": "We need a quote for custom manufacturing of specific components. Please provide details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request: Delivery Delays",
+		"message": "Our delivery is delayed, and we need a quick resolution. Can you provide an update?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We're experiencing issues with our latest order. Can you assist us with troubleshooting?",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "I have a large order to place but need to confirm pricing first. Can you expedite this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We believe we could collaborate effectively. What are your terms for a potential partnership?",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I wanted to share my experience with your product. Overall, I'm satisfied but have a few suggestions.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Your account is at risk of being suspended. Please verify your information immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Specifications",
+		"message": "Could you provide the technical specifications for your latest manufacturing equipment?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "We are having issues processing a payment for our last order. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Quality Control Measures",
+		"message": "What quality control measures do you have in place? We're evaluating suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration",
+		"message": "We are interested in collaborating on a project. Please let us know how we can start a discussion.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Capabilities",
+		"message": "Can you outline your manufacturing capabilities? We are considering a long-term contract.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Shipping Information Needed",
+		"message": "I need the shipping details for my current order. It\u2019s critical for our project timeline.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Material Samples",
+		"message": "Could you send samples of your materials for our evaluation? We need them for an upcoming project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We have a proposal that could benefit both our companies. Let\u2019s discuss!",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote Request for Production Services",
+		"message": "I\u2019m looking for a quote on your production services for a new product line.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "Please confirm your account to avoid service interruption. Immediate action is required.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Inquiry About Equipment",
+		"message": "Can you provide more information on the maintenance requirements for your equipment?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Product Availability",
+		"message": "I need confirmation on the availability of your products for an urgent order!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry for Manufacturing Services",
+		"message": "I would like to know more about your manufacturing services and pricing.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Inquiry",
+		"message": "We\u2019re looking for partners in manufacturing. Are you interested in discussing this further?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Quote",
+		"message": "Please provide a quote for producing 500 units of our design. Include lead times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Cancellation Request",
+		"message": "I need to cancel an order immediately due to unforeseen circumstances. Please assist!",
+		"is_spam": true
+	},
+	{
+		"subject": "Follow-Up on Previous Inquiry",
+		"message": "I\u2019m following up on my previous inquiry about your manufacturing capabilities.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request for Partnership",
+		"message": "We have an urgent partnership proposal that requires immediate attention.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Price List",
+		"message": "Could you send me your current price list for all products? Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Issue: Immediate Attention Required",
+		"message": "Your account is flagged for review. Please provide the necessary updates quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Sustainability Practices",
+		"message": "What sustainability practices do you implement in your manufacturing process?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Need Product Samples",
+		"message": "I need product samples sent ASAP for a critical project deadline.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Collaboration",
+		"message": "We are exploring collaborations with manufacturers. Are you open to discussions?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Confirmation Needed",
+		"message": "I need confirmation of my order as soon as possible. It\u2019s urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Assistance Required",
+		"message": "We're facing technical difficulties with your equipment and need assistance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Your Production Capacity",
+		"message": "What is your production capacity for large orders? We need this info for planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal Inquiry",
+		"message": "We would like to discuss a partnership proposal that could be beneficial for both parties.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Custom Quote",
+		"message": "Can I get a custom quote for a specific project we're working on? Thanks!",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Confirmation Needed",
+		"message": "I need confirmation on my recent payment to avoid disruption in services.",
+		"is_spam": true
+	},
+	{
+		"subject": "Follow-Up on Quote Request",
+		"message": "I\u2019m following up on the quote request I submitted last week. Any updates?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Misplaced Order Inquiry",
+		"message": "My order appears to be misplaced. Can you investigate this immediately?",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Your Service",
+		"message": "Just wanted to share my feedback regarding your service. Overall, very positive experience!",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry for New Manufacturing Technologies",
+		"message": "Can you provide information on new manufacturing technologies you offer?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration Discussion",
+		"message": "We\u2019re interested in discussing potential collaborations with your company. Let\u2019s connect!",
+		"is_spam": true
+	},
+	{
+		"subject": "Account Status Alert",
+		"message": "Your account status requires immediate attention to prevent service disruption. Please respond.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Lead Times",
+		"message": "What are your lead times for manufacturing? We need to plan our production schedule.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quote",
+		"message": "Hello, we are interested in your latest manufacturing solutions. Could you provide a quote for our upcoming project? Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We would like to explore potential partnership opportunities with your company for mutual benefits. Please respond at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We are experiencing issues with our production line equipment. Can someone reach out to assist us?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing",
+		"message": "I placed a large order last week and I need to confirm the shipping details. It\u2019s urgent as we are running low on stock.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Manufacturing Capabilities",
+		"message": "Could you please provide more information about your manufacturing capabilities and lead times?",
+		"is_spam": false
+	},
+	{
+		"subject": "Business Proposal",
+		"message": "I have a unique business proposal that can significantly enhance your market reach. Looking forward to your response.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "We would like to request samples of your products for evaluation. Please let us know the process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your account needs an urgent update. Please click the link below to verify your information.",
+		"is_spam": true
+	},
+	{
+		"subject": "Production Cycle Times",
+		"message": "Can you provide insights into your production cycle times for various products? This is critical for our planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Inquiry",
+		"message": "We need to place a large order immediately but are facing payment issues. Please assist!",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Control Measures",
+		"message": "What measures do you have in place for quality control during the manufacturing process?",
+		"is_spam": false
+	},
+	{
+		"subject": "Sponsorship Opportunity",
+		"message": "We are looking for sponsors for our upcoming event. Would your company be interested in partnering with us?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Documentation",
+		"message": "Could you send me the technical documentation for your latest machinery? It would be greatly appreciated.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Interest",
+		"message": "I believe there is a great opportunity for collaboration between our companies. Let\u2019s discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Support for Equipment",
+		"message": "Our equipment has been malfunctioning, and we require immediate support. Please get back to me as soon as possible.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Confirmation Needed",
+		"message": "I have not received confirmation for my recent order. Can you please check its status?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Business Opportunity",
+		"message": "I have an exciting business opportunity that could benefit your company greatly. Can we schedule a call?",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Process Inquiry",
+		"message": "Can you explain your manufacturing processes and the technologies you use? We are very interested.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request for Quote",
+		"message": "We need a quote for a large quantity of components. This is time-sensitive!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Schedule",
+		"message": "Could you please provide your production schedule for the next quarter? Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Your account requires immediate verification. Please follow the instructions in this message.",
+		"is_spam": true
+	},
+	{
+		"subject": "Looking for Manufacturing Partners",
+		"message": "We are seeking manufacturers to partner with for a new line of products. Can we connect?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiring About Recycling Options",
+		"message": "What recycling options do you offer for your products? We are committed to sustainability.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We would like to propose a partnership that can enhance both our businesses. Can we discuss?",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Order",
+		"message": "I would like to provide feedback on my recent order experience. Please contact me.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "I have an issue with my order processing. We need this resolved quickly as we are out of stock.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Manufacturing",
+		"message": "Do you offer custom manufacturing solutions? We have specific requirements that need to be met.",
+		"is_spam": false
+	},
+	{
+		"subject": "Unsolicited Marketing Offer",
+		"message": "I have a marketing service that can greatly increase your sales. Let's discuss how we can work together.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Maintenance Schedule",
+		"message": "Can you provide us with your equipment maintenance schedule? It's crucial for our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Supply Chain Assistance",
+		"message": "Our supply chain is disrupted, and we need your assistance to expedite our orders.",
+		"is_spam": true
+	},
+	{
+		"subject": "Looking for Equipment Upgrade Options",
+		"message": "We are considering upgrading our equipment. Can you provide us with the options available?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "Your account has been flagged for verification. Please respond immediately to avoid disruptions.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About OEE Improvements",
+		"message": "Can you share how your solutions can improve our Overall Equipment Effectiveness?",
+		"is_spam": false
+	},
+	{
+		"subject": "Fake Urgent Request",
+		"message": "We need to place a huge order but there\u2019s an issue with our payment method. Please assist ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on New Products",
+		"message": "I would love to provide feedback on your new product line. Please let me know how to proceed.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration",
+		"message": "I have some ideas for collaboration that could benefit both our companies. Let's chat soon!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Manufacturing Standards",
+		"message": "What manufacturing standards do you adhere to? This is important for our compliance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We are exploring partnership opportunities with manufacturers and would like to discuss potential synergies.",
+		"is_spam": true
+	},
+	{
+		"subject": "Urgent Support Needed",
+		"message": "We need urgent technical support for our production line. Please contact us immediately!",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Product Pricing",
+		"message": "Can you provide pricing information for your product range? We are interested in bulk purchasing.",
+		"is_spam": false
+	},
+	{
+		"subject": "SEO Services Offer",
+		"message": "I can help improve your online presence with my SEO services. Let's talk about it.",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Processing Confirmation",
+		"message": "I need confirmation on my order processing status as we are facing delays. This is urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback Request",
+		"message": "I would like to provide feedback on my recent interaction with your team. Please reach out.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Proposal",
+		"message": "We have a compelling proposal that I believe will interest you. Can we schedule a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry into Lean Manufacturing Practices",
+		"message": "What lean manufacturing practices do you implement? We're looking to adopt similar methods.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "I have a payment issue related to a recent order. Please contact me ASAP to resolve this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Seminar",
+		"message": "Are you offering any technical seminars or workshops in the near future? We would like to attend.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "I believe our companies could benefit from a partnership. Could we discuss this further?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Cycle Time Reduction",
+		"message": "How can your solutions help us reduce cycle times in our manufacturing? This is a priority for us.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request Regarding Shipment",
+		"message": "There is an urgent issue with our shipment. Please respond quickly to resolve this matter.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Catalog",
+		"message": "Could you send me your latest equipment catalog? We're considering new purchases.",
+		"is_spam": false
+	},
+	{
+		"subject": "Unsolicited Business Opportunity",
+		"message": "I have a business opportunity that could enhance your operations significantly. Let\u2019s discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Hi, I would like to request a quote for 100 units of your latest product. Please send details on pricing and lead time.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "Hello, we are interested in exploring a potential partnership. Our company specializes in logistics solutions and we believe we can add value to your operations. Let's discuss further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I am experiencing issues with one of the machines purchased last year. It keeps shutting down unexpectedly. Can you provide assistance?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Processing",
+		"message": "We need to process an order of 500 units urgently. However, our payment has not gone through. Could you expedite the shipping?",
+		"is_spam": true
+	},
+	{
+		"subject": "General Inquiry",
+		"message": "Can you provide more information about your manufacturing capabilities? Specifically, I am interested in custom products.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Dear team, I received an alert about my account needing verification. Could you please confirm if this is legitimate?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Hello, I would like to receive your latest product catalog. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "I recently saw your promotional offer and I am interested in bulk purchasing. What discounts can you offer?",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Assurance Questions",
+		"message": "Could you elaborate on your quality assurance processes? I have some concerns regarding product standards.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We are a tech startup looking to integrate your manufacturing services. Let's schedule a call to discuss potential collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Maintenance Schedule",
+		"message": "Hi, can you send me the maintenance schedule for the equipment we purchased?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Query",
+		"message": "I need to know the status of my order placed last week. It's critical for our project timelines.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "I received a message saying my account needs to be updated urgently. Please confirm the details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Process Inquiry",
+		"message": "Can you explain your manufacturing process? I am particularly interested in your lean manufacturing practices.",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Pricing",
+		"message": "I would like to know the bulk pricing for your products. We are planning a large order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Suspicious Partnership Proposal",
+		"message": "We would like to discuss a unique partnership opportunity that could enhance both our businesses. Please reply at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Customer Feedback",
+		"message": "I would like to give feedback on the recent order I received. The quality was exceptional!",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Status Inquiry",
+		"message": "Could you provide an update on my recent order? It's been over two weeks since I placed it.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "I represent a large retailer interested in partnering with your manufacturing company. Could we set up a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Specifications",
+		"message": "Can you send me the specifications for your latest product line? We are considering them for our next project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Customization Inquiry",
+		"message": "I want to know if you offer customization options for your products. Please provide details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Inquiry",
+		"message": "I saw your promotion online and would like to know more about it. Are there any special terms?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Warranty Information",
+		"message": "Can you provide details about the warranty for the machinery we purchased?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "I received a notification about account verification. Please guide me on how to proceed.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Assistance Request",
+		"message": "I need help with one of your machines that is malfunctioning. Can someone assist me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Partnership Proposal",
+		"message": "We would like to propose a partnership that could benefit both our companies significantly. Let's discuss soon.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I just wanted to thank you for the excellent service and quality of the products we received.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Could you please send me a quote for 250 units of your product? Looking forward to your response.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Confirmation Needed",
+		"message": "I haven't received confirmation for my order placed last week. Can you check on this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We are a leading firm in our industry and would like to discuss a possible partnership with your company.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Product Range",
+		"message": "What types of products do you manufacture? I'm interested in potential procurement.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "I received a notification about my account needing verification. Please confirm the legitimacy.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Request",
+		"message": "I need assistance with a technical issue related to one of your products. Please get back to me.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Pricing Information",
+		"message": "Can you provide pricing information for your range of products? We are looking to place a large order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Business Collaboration",
+		"message": "We are interested in exploring business opportunities with your company. Let\u2019s connect.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Quality",
+		"message": "I wanted to share my feedback regarding the quality of the recent shipment. It was outstanding!",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Inquiry",
+		"message": "Can you provide an update on the shipping status of my recent order? It's critical for our schedule.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Processing",
+		"message": "We have an issue with payment processing for our last order. Please respond urgently.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Capabilities",
+		"message": "Can you share information about your production capabilities? We're considering a partnership.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "I represent a company that is interested in a strategic partnership. Let's discuss potential collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "General Inquiry about Services",
+		"message": "Could you provide more details about the services you offer? I am considering a project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "I received a message about my account needing urgent verification. Please clarify.",
+		"is_spam": true
+	},
+	{
+		"subject": "Customer Service Request",
+		"message": "I need help with an order I placed last month. Can someone assist me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "We are interested in placing a bulk order. What are your terms and discounts?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Discussion",
+		"message": "We are interested in discussing a partnership that could benefit both parties significantly. Let's connect soon.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Quality Inquiry",
+		"message": "Can you provide details on your quality assurance practices? We prioritize quality in our supply chain.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Request",
+		"message": "I need urgent assistance with a payment issue regarding my account. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Inquiry",
+		"message": "I have some technical questions regarding your manufacturing process. Can we set up a call?",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Status Update",
+		"message": "Can you provide an update on the shipping status of our order? It's crucial for our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We have a proposal for a partnership that could enhance our market reach. Let\u2019s discuss this opportunity.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Feedback",
+		"message": "I wanted to provide feedback on the product we received recently. It met our expectations!",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Catalog",
+		"message": "Could you send me your latest product catalog? I am looking to make a purchase soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "I am facing an issue with the processing of my order. Could you assist me with this?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote",
+		"message": "Hello, we are looking to get a quote for a bulk order of steel components for our new project. Please provide pricing and lead times. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are a startup looking to partner with a reputable manufacturing company to develop innovative products. Can we schedule a call?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We are experiencing issues with our machinery. Could you provide assistance and possibly send a technician to our site?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Dear team, I received an alert that requires immediate attention regarding my account. Please contact me urgently to resolve this issue.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote Request for Custom Parts",
+		"message": "I am interested in custom aluminum parts for our latest project. Can you provide a quote and the minimum order quantity?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Inquiry",
+		"message": "I placed a large order last week. However, I have not received any confirmation. Can you verify the status?",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Specifications",
+		"message": "Can you send me the specifications for your latest line of industrial pumps? We are considering them for our upcoming project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request for Prototypes",
+		"message": "We need prototypes of your new product line by the end of the month. Please confirm if this is possible.",
+		"is_spam": true
+	},
+	{
+		"subject": "Lean Manufacturing Consultation",
+		"message": "I am interested in your consulting services for lean manufacturing. Could you provide details on how to proceed?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration",
+		"message": "I believe our companies could benefit from a collaboration. Let\u2019s discuss potential projects that align with our goals.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote on Injection Molding",
+		"message": "Can you provide a quote for injection molding services for about 10,000 units? Looking forward to your response.",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Existing Order",
+		"message": "Hello, I\u2019d like to provide feedback on my recent order which had some issues. Can someone reach out to discuss?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inventory Management Solutions",
+		"message": "We are looking for solutions to improve our inventory management. Can you share more about your offerings?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "I am facing a payment issue with my recent order. Please contact me immediately to rectify this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Capabilities",
+		"message": "Could you send over information regarding your manufacturing capabilities and certifications?",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Quality Inquiry",
+		"message": "I have concerns about the quality of the last shipment received. Can someone address this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Strategic Partnership",
+		"message": "We are exploring strategic partnerships in the manufacturing sector. Let's schedule a discussion.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Timeframes",
+		"message": "What are the typical production timeframes for your products? We need this information for planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "There\u2019s an urgent need to update my account details to avoid disruption in service. Please assist ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "I would like to inquire about bulk ordering options for your machinery parts. Please send the details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Business Opportunity",
+		"message": "We have a large-scale project that may require your services. Can we discuss potential opportunities?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Compliance Documentation",
+		"message": "Can you provide compliance documentation for your manufacturing processes? This is required for our records.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Launch Inquiry",
+		"message": "I heard about your new product launch and would like more information. Could you send details?",
+		"is_spam": false
+	},
+	{
+		"subject": "Quick Quote Request",
+		"message": "I need a quick quote for some custom fabrication. Can you respond quickly? We're in a hurry!",
+		"is_spam": true
+	},
+	{
+		"subject": "General Inquiry",
+		"message": "Hello, can you tell me more about your manufacturing processes? I'm interested in how you operate.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Part Replacement",
+		"message": "We need a replacement part urgently for our production line. Can you expedite this order?",
+		"is_spam": true
+	},
+	{
+		"subject": "Machine Repair Services",
+		"message": "Our machine is down and we need immediate repair services. Can you send someone over today?",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Proposal",
+		"message": "I have a proposal for collaboration that could be mutually beneficial. Can we set up a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote for Metal Fabrication",
+		"message": "I am looking for a quote for metal fabrication services for a new project. Please send the details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Payment Confirmation Needed",
+		"message": "I need confirmation of payment for my last order. There seems to be a discrepancy.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry about Production Efficiency",
+		"message": "What steps do you take to ensure production efficiency? I\u2019d like to learn about your processes.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Fulfillment Issue",
+		"message": "There\u2019s an urgent issue with our order fulfillment. Please resolve this as soon as possible.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Machinery Specifications",
+		"message": "Could you send the specifications for your latest machinery? We are considering a purchase.",
+		"is_spam": false
+	},
+	{
+		"subject": "Support for Software Integration",
+		"message": "We need help integrating your software with our existing systems. Can someone assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "Offer for Business Solutions",
+		"message": "I can provide you with innovative solutions to improve your manufacturing processes. Let\u2019s chat!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Safety Standards",
+		"message": "What safety standards do your products adhere to? Need this for compliance checks.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Supplier Relationship",
+		"message": "I believe we could create a strong supplier relationship. Can we discuss potential terms?",
+		"is_spam": true
+	},
+	{
+		"subject": "Bulk Materials Request",
+		"message": "We need a quote for bulk materials for an upcoming project. Please contact me with details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Updated Catalog",
+		"message": "Can you send me the updated product catalog? I need it for our procurement planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Shipping Clarification",
+		"message": "I need clarification on shipping details for my last order. Please contact me urgently.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry about Custom Solutions",
+		"message": "I am seeking custom manufacturing solutions for a unique project. Can we discuss options?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Investment Opportunity",
+		"message": "We are looking to invest in promising manufacturing companies. Can you provide more information?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Delivery Schedule",
+		"message": "What is the current delivery schedule for our orders? We need to plan accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback Request",
+		"message": "I\u2019d like to give feedback on our recent order experiences. Can someone reach out?",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Joint Venture",
+		"message": "We are interested in discussing a joint venture that could enhance our capabilities. Let\u2019s connect!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Capabilities",
+		"message": "Can you provide information on your production capabilities? We are evaluating suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Quality Concern",
+		"message": "There are serious quality concerns with the last shipment. Please address this immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Sustainable Practices",
+		"message": "What sustainable practices do you implement in your manufacturing processes? I\u2019d like to know more.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Technical Documentation",
+		"message": "Could you send me the technical documentation for your latest products? We need this for our review.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Need for Spare Parts",
+		"message": "We urgently need spare parts to avoid production downtime. Can you expedite this request?",
+		"is_spam": true
+	},
+	{
+		"subject": "Pricing Inquiry",
+		"message": "Can you provide me with pricing information for your manufacturing services? Looking forward to your reply.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Hello, we are interested in your manufacturing services for a new project and would like a quote for 500 units of custom parts.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are a logistics company looking to partner with a manufacturing firm for a long-term contract. Please provide details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "Our production line has been experiencing downtime. Can you provide immediate assistance?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Dear team, I received an email stating my account is under review. Please confirm my account status.",
+		"is_spam": true
+	},
+	{
+		"subject": "Bulk Order Request",
+		"message": "We would like to place an urgent order for 1000 units of your product. Please confirm shipping details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Pricing Inquiry",
+		"message": "Can you send me your latest pricing catalog for industrial components?",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "We encountered issues with the last order. Can someone reach out to resolve this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Production Inquiry",
+		"message": "What is your current lead time for custom manufacturing?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Processing Issue",
+		"message": "I need to change the shipping address on my order placed yesterday. Please respond ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Samples",
+		"message": "I would like to request samples of your materials for evaluation.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We are interested in discussing a potential partnership to enhance our product offerings.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Control Inquiry",
+		"message": "Can you provide information about your quality control processes?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Confirmation",
+		"message": "We have made a payment for an order but haven't received confirmation. Please check.",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Manufacturing Support",
+		"message": "We are facing issues with our manufacturing equipment and need assistance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "I saw your promotional offer and would like to know if it applies to our next order.",
+		"is_spam": true
+	},
+	{
+		"subject": "OEE Consultation Request",
+		"message": "We are looking to improve our OEE and would appreciate any consulting services you offer.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Payment Details",
+		"message": "Could you send me the payment details for our recent orders? Thanks!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Cycle Times",
+		"message": "What are your average cycle times for production runs?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Update Required",
+		"message": "Your system has flagged my account for review. Please respond immediately to avoid disruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Availability",
+		"message": "Can you tell me when the new product line will be available for order?",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "We believe a collaboration could be mutually beneficial. Let's discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Shipping Inquiry",
+		"message": "What are the shipping options available for our recent order?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Compliance Documents",
+		"message": "Could you provide compliance documents for your products?",
+		"is_spam": false
+	},
+	{
+		"subject": "Need Assistance with Rework Costs",
+		"message": "We are experiencing high rework costs and need your advice on reducing them.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Mistake on Invoice",
+		"message": "There is an error on our last invoice. Please rectify it at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Lean Manufacturing",
+		"message": "What lean manufacturing practices do you implement in your processes?",
+		"is_spam": false
+	},
+	{
+		"subject": "Possible Merger Discussion",
+		"message": "We are considering a merger and would like to explore synergies with your company.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Specifications",
+		"message": "Please send the technical specifications for your latest products.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Cancellation",
+		"message": "I need to cancel my recent order due to unforeseen circumstances. Please confirm.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Yield Rates",
+		"message": "Can you share your average yield rates for your products?",
+		"is_spam": false
+	},
+	{
+		"subject": "Business Proposal",
+		"message": "I have a proposal that could increase sales for both our companies. Let's connect.",
+		"is_spam": true
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "Please verify my account as I cannot access it. I need it fixed ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Equipment Efficiency",
+		"message": "What measures do you take to ensure high equipment efficiency?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Missing Shipment",
+		"message": "Our shipment has not arrived. We need this resolved immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Customization",
+		"message": "Can you customize a product according to our specifications?",
+		"is_spam": false
+	},
+	{
+		"subject": "Interest in Joint Venture",
+		"message": "We are interested in a joint venture and would like to discuss potential terms.",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Technical Assistance",
+		"message": "Can you assist us with technical issues we've encountered during production?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Status Inquiry",
+		"message": "Could you provide an update on the status of our recent order?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Dispute",
+		"message": "We dispute a charge on our last invoice. Please respond urgently to resolve this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Capabilities",
+		"message": "What are your manufacturing capabilities for large-scale projects?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Investment Inquiry",
+		"message": "I am interested in investing in your company and would like to discuss options.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Assurance Inquiry",
+		"message": "Please provide details about your quality assurance processes.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Delivery Issue",
+		"message": "We have not received our delivery on time and need this resolved ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Process Inquiry",
+		"message": "Can you explain your manufacturing process for our understanding?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Collaboration",
+		"message": "Let's explore collaboration opportunities for mutual benefits.",
+		"is_spam": true
+	},
+	{
+		"subject": "Urgent: Cancellation Request",
+		"message": "I need to cancel our contract due to unforeseen circumstances. Please confirm.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Payment Terms",
+		"message": "What are your payment terms for new clients?",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposed Supply Agreement",
+		"message": "We are interested in establishing a supply agreement with your company.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Production Costs",
+		"message": "Can you provide an estimate of production costs for our project?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Product Recall Information",
+		"message": "We received a notification about a product recall. Please provide details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Consultation",
+		"message": "We would like to schedule a consultation regarding our production line.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Contract Review Needed",
+		"message": "I need an urgent review of our existing contract with your firm.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Hi, I would like to get a quote for 1000 units of aluminum parts. Please send me your best price.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Inquiry",
+		"message": "Dear Team, please confirm my account details as I believe there has been unauthorized access. Urgent response needed!",
+		"is_spam": true
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in exploring potential partnership opportunities with your company. Let's discuss!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I am facing issues with the machinery we purchased. Can you help troubleshoot?",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Discount",
+		"message": "Hello, I\u2019d like to order 5000 units of your product. What discounts do you offer for such bulk orders?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Processing",
+		"message": "I placed a large order last week and need confirmation of shipment immediately. PayPal payment is ready.",
+		"is_spam": true
+	},
+	{
+		"subject": "General Inquiry",
+		"message": "Can you please provide more information on your manufacturing processes and capabilities?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Dear User, your account is at risk. Please verify your details to avoid suspension!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "We would like to request samples of your new line of products for evaluation. Thanks!",
+		"is_spam": false
+	},
+	{
+		"subject": "Follow-up on Previous Inquiry",
+		"message": "I previously contacted you about pricing for your services but haven't received a response. Please let me know!",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "Hello, I represent a marketing agency and would like to propose a promotional collaboration that could benefit both parties.",
+		"is_spam": true
+	},
+	{
+		"subject": "Maintenance Scheduling",
+		"message": "Hi, can we schedule maintenance for the equipment we bought from you last year? Need it done soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Production Capacity",
+		"message": "We need to increase our order capacity immediately. Can you handle a rush order? Let me know the details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I wanted to share my feedback on the recent equipment we purchased. It has exceeded our expectations!",
+		"is_spam": false
+	},
+	{
+		"subject": "New Order Inquiry",
+		"message": "I am looking to place a large order of machinery parts. Can you confirm availability and pricing?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We have a proposal for a joint venture that could mutually benefit our companies. Please get back to me!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Documentation",
+		"message": "Could you please send me the technical documentation for the latest equipment models?",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Confirmation Needed",
+		"message": "I need confirmation on the shipping date for my last order. It\u2019s critical for our production schedule!",
+		"is_spam": false
+	},
+	{
+		"subject": "Payment Processing Issue",
+		"message": "I am having issues with the payment for my last order. Can you assist me in resolving this quickly?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Inquiry",
+		"message": "I heard about your new product launch. Can you please send me more information and pricing?",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "I believe there\u2019s potential for our companies to collaborate on a new project. Looking forward to your thoughts!",
+		"is_spam": true
+	},
+	{
+		"subject": "Account Verification Required",
+		"message": "Your account is inactive. Please verify your information to restore access!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Catalog",
+		"message": "Can you send me a catalog of your available manufacturing equipment? I am interested in several options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Production Rates",
+		"message": "What are your production rates for large orders? Looking to get started soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Need to Change Order",
+		"message": "I need to change the order details for my last shipment. It\u2019s urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Supplier Qualification",
+		"message": "We are currently qualifying new suppliers. Please provide your company information and product specifications.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Business Partnership",
+		"message": "I am interested in discussing a business partnership that could enhance our offerings. Let\u2019s connect!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Request",
+		"message": "Can you assist with a technical issue we are experiencing with the machinery? Appreciate your help!",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry for Custom Solutions",
+		"message": "Do you offer customization for your products? I have specific needs for my project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Confirmation",
+		"message": "I need confirmation of the payment I made for a recent order. It\u2019s very important!",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Return Process",
+		"message": "I would like to understand the process for returning a defective product. Thank you.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Order Inquiry",
+		"message": "We are looking to place a new order and would like to know the lead time for delivery.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "I have a unique opportunity for partnership that could increase sales for both our companies. Let\u2019s chat!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Pricing Information",
+		"message": "Can you send me your current pricing list for your products? We are planning to place an order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Compliance Issue",
+		"message": "We've been notified of a compliance issue with your recent shipment. Please address this ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Maintenance Plans",
+		"message": "Can you provide information on your maintenance plans for the equipment we purchased? Thanks!",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping and Handling Inquiry",
+		"message": "What are your shipping and handling fees for large orders? Need this info for budgeting.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration",
+		"message": "I would like to discuss a potential collaboration that could be beneficial for both parties. Interested?",
+		"is_spam": true
+	},
+	{
+		"subject": "Support Request",
+		"message": "I am experiencing issues with our equipment and need technical support. Please contact me.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Query",
+		"message": "I need to know the status of my recent order as it is critical for our operations. Please respond ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Quality Standards",
+		"message": "What quality standards do your products adhere to? Looking for compliance details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for a Quote",
+		"message": "Hi, I'm interested in getting a quote for some customized parts. Please send me your details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Discussion",
+		"message": "We are a growing company and would like to discuss a potential partnership with you. Let me know your availability!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We have a malfunctioning machine and need immediate assistance. Please get back to us quickly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Production Lead Times",
+		"message": "Can you provide information on lead times for your products? We need to plan our production schedule.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Account Issue",
+		"message": "There seems to be an issue with my account. Please verify my information to avoid disruption of services.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Capabilities",
+		"message": "What are your manufacturing capabilities? We are looking for a supplier for our next project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Partnership",
+		"message": "I believe there\u2019s an opportunity for a mutually beneficial partnership. Let\u2019s discuss this further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Order Status",
+		"message": "Can you provide an update on the status of my recent order? It\u2019s quite urgent.",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping and Delivery Inquiry",
+		"message": "What are the expected shipping times for large orders? We need this information for planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Last Minute Order",
+		"message": "I need to place a last-minute order for 300 units. Can you help expedite this?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Questions About Your Products",
+		"message": "I have some technical questions regarding your products. Can someone assist me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Pricing and Availability",
+		"message": "Hi, I\u2019m looking for pricing and availability on your latest product line. Please send this information.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Request",
+		"message": "I need to confirm that payment has been processed for my recent order. This is urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote on Steel Components",
+		"message": "Hi, we are looking to get a quote for a bulk order of steel components for our production line. Please provide the pricing and lead time.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Production Line Support Needed",
+		"message": "We are experiencing unexpected downtime on our production line. Please respond urgently to assist us in resolving this issue.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "I am reaching out to explore potential partnership opportunities between our companies. We specialize in supply chain solutions.",
+		"is_spam": true
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Dear Customer, your account needs to be verified to avoid suspension. Please send us your details to confirm.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Manufacturing",
+		"message": "Hello, we are interested in custom manufacturing solutions. Can you provide more information about your capabilities?",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "We placed a large order but are having issues with payment processing. Can you help us expedite this?",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Your Product Line",
+		"message": "I would like to provide feedback on the quality of your latest product line. Can someone reach out to me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "I came across your promotional offer for bulk purchases. Could you provide more details?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Request",
+		"message": "We have questions regarding the installation of your latest machinery. Please contact us for assistance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Manufacturing Capabilities",
+		"message": "Can you send us your manufacturing capabilities brochure? We're considering options for a new project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Sponsorship Proposal",
+		"message": "We are looking for sponsors for our upcoming event and believe your company would be a great fit. Let's discuss this opportunity.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Lean Manufacturing Techniques",
+		"message": "Could you provide insights on how your company implements lean manufacturing in your processes?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Product Delivery Query",
+		"message": "We need an update on our product delivery scheduled for this week. It\u2019s critical that we receive it on time.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Exploration",
+		"message": "I am interested in exploring a potential partnership between our companies for manufacturing solutions.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quality Assurance Processes",
+		"message": "Can you share your quality assurance processes? We're looking to ensure our suppliers meet high standards.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Bulk Order Issue",
+		"message": "I need immediate assistance with our bulk order that hasn't shipped yet. This is very urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Timeline",
+		"message": "What is the typical production timeline for your custom parts? We need this information for planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Inquiry",
+		"message": "I have questions about the services linked to our account. Can someone assist me?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Recycling Practices",
+		"message": "I am interested in knowing how your company handles recycling in your manufacturing process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Special Offer on Machinery",
+		"message": "We are running a special offer on machinery that may interest you. Let us know if you want to learn more!",
+		"is_spam": true
+	},
+	{
+		"subject": "Support for Equipment Maintenance",
+		"message": "Could you provide guidance on the maintenance schedule for your equipment? We want to ensure optimal performance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Shipping Problem",
+		"message": "There is a problem with our recent shipment. It was supposed to arrive yesterday and we need it ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Bulk Order Request",
+		"message": "I would like to request a quote for a large order of your industrial parts.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Testing Services",
+		"message": "Do you offer testing services for the products you manufacture? We need this for compliance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Proposal",
+		"message": "Let's discuss how our companies can collaborate on a new project. I believe there is potential here.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Specifications",
+		"message": "Can you send me the specifications for your latest product? We are interested in purchasing.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Verification Needed",
+		"message": "Please verify our account to avoid any disruption in service. We rely heavily on your products.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Manufacturing Costs",
+		"message": "What are your manufacturing costs for small batches? We are considering a trial order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Partnership Discussion",
+		"message": "Our company is interested in a partnership that could benefit both parties. Please get in touch.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Machinery Maintenance Guidelines",
+		"message": "Could you provide the maintenance guidelines for your machinery? We want to keep everything running smoothly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Lead Times",
+		"message": "What are your standard lead times for production? We are looking to plan our inventory.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Follow-Up",
+		"message": "I am following up on our recent order status. We need to ensure everything is on track for delivery.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "We have a payment issue with a recent order and need immediate assistance to resolve it.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on New Product Launch",
+		"message": "Can you provide details about your new product launch? We're interested in the features.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Review Needed",
+		"message": "I would like to schedule a review of our account and the services provided. Please let me know when we can discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Documentation",
+		"message": "Could you send us the technical documentation for your latest machinery? We need it for compliance purposes.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Sponsorship Inquiry",
+		"message": "We are looking for sponsors for our upcoming event and thought your company might be interested.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Your Services",
+		"message": "I would like to share some feedback on your services. Please let me know who to contact.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "Can we get samples of your products? We're considering a larger order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Delivery Delay Notification",
+		"message": "Our recent shipment has been delayed and we need urgent clarification on the status.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Automation Solutions",
+		"message": "Do you offer automation solutions for manufacturing processes? We're looking to improve efficiency.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "I would like to propose a partnership that could enhance our manufacturing capabilities.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Return Authorization",
+		"message": "We need a return authorization for a defective product received last week. Please advise.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Sustainable Practices",
+		"message": "What sustainable practices do you implement in your manufacturing processes? We are interested in eco-friendly solutions.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Confirmation Needed",
+		"message": "We need confirmation on our payment for the recent order to avoid service interruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Catalog",
+		"message": "Could you send us your equipment catalog? We're looking to upgrade our machinery.",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Inquiry",
+		"message": "Can you provide the shipping details for our latest order? We need it ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Quality Certifications",
+		"message": "What quality certifications does your company hold? We need this for our records.",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Production Process",
+		"message": "I have some feedback regarding your production process that I would like to discuss. Please reach out.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Hi, I'm interested in getting a quote for 500 units of your industrial pumps. Please provide pricing and lead times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are a startup looking for potential partners in manufacturing. Can we discuss opportunities? My contact is urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I need assistance with our machine's software update. It\u2019s been malfunctioning since the last patch.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Our account seems to have a discrepancy in billing. Please resolve this at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "I placed an order last week but haven\u2019t received a confirmation. Can you check on this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Manufacturing Capabilities",
+		"message": "Can you provide details on your manufacturing capabilities, specifically in metal fabrication?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request for Quotation",
+		"message": "I need a quote for 1000 units with a quick turnaround. This is critical for our project timeline!",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Products",
+		"message": "We\u2019ve been using your products and would like to provide some feedback regarding their performance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Sponsorship Opportunity",
+		"message": "We are organizing a local event and are seeking sponsors. Can we discuss potential collaboration?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "Could you send us samples of your latest products? We\u2019re considering a bulk purchase.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Cancellation",
+		"message": "I need to cancel my order immediately. Please confirm this as soon as possible.",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Process Inquiry",
+		"message": "Can you explain your lean manufacturing processes? We are interested in implementing similar practices.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inventory Management Solutions",
+		"message": "I'm looking for solutions to improve our inventory management. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Proposal",
+		"message": "We have an innovative idea that could benefit both our companies. Let's discuss potential collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Warranty Information",
+		"message": "I\u2019d like to know more about the warranty for your machinery. Could you provide the details?",
+		"is_spam": false
+	},
+	{
+		"subject": "Sourcing Materials",
+		"message": "Can you help us source high-quality materials for our production line? We need them urgently.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Engineering Support",
+		"message": "We are encountering issues with our equipment. Can you send an engineer to assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "Production Rates Inquiry",
+		"message": "What are your current production rates and capabilities? We need to understand your capacity.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We are interested in discussing a potential partnership. Please reach out as soon as you can.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Invoice",
+		"message": "Can you send me the invoice for our last order? It's needed for our accounting department.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Price Adjustment Request",
+		"message": "Due to unforeseen circumstances, we need to adjust the pricing on our current orders. This is very urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Assurance Questions",
+		"message": "I have some questions regarding your quality assurance processes. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "We are looking to place a bulk order and would like to discuss pricing options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Development Inquiry",
+		"message": "We have a concept for a new product and would like to know if you can assist with development.",
+		"is_spam": true
+	},
+	{
+		"subject": "Maintenance Schedule Request",
+		"message": "What is your recommended maintenance schedule for your equipment? We want to ensure optimal performance.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Vendor Application",
+		"message": "We would like to apply as a new vendor. Please send me the application form.",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Delay Notification",
+		"message": "I noticed a delay in shipping my last order. Can you provide an update?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Partnership Discussion",
+		"message": "We believe our companies would align well. Can we schedule a meeting to discuss?",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Availability Inquiry",
+		"message": "Are your latest products available for immediate shipping? We need them for an urgent project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Compliance Documents",
+		"message": "I need compliance documents for our records. Can you send them over?",
+		"is_spam": false
+	},
+	{
+		"subject": "Manufacturing Equipment Inquiry",
+		"message": "We are interested in your CNC machines. Can you provide specifications and pricing?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Supply Chain Issue",
+		"message": "We have a critical supply chain issue affecting our production and need your immediate assistance.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Could you send us your latest product catalog? We are considering new purchases.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are a consulting firm looking to partner with a manufacturer. Can we discuss potential collaboration?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quality Control Information",
+		"message": "Can you provide details on your quality control procedures? It's important for our compliance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Bulk Order Inquiry",
+		"message": "We need to place a bulk order immediately due to a client request. Please respond quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Maintenance Support Request",
+		"message": "I need support for our maintenance team regarding your machines. Can you assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Line Inquiry",
+		"message": "What new product lines do you have coming out this year? We're interested in potential partnerships.",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Information Request",
+		"message": "Can you confirm the shipping details for our last order? We are concerned about delivery times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Invoice Issue",
+		"message": "There\u2019s an issue with the invoice we received. Can you address this urgently?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Standards",
+		"message": "Could you send me your manufacturing standards and certifications? We need them for our audit.",
+		"is_spam": false
+	},
+	{
+		"subject": "Sales Inquiry",
+		"message": "Can you provide pricing for your latest line of machinery? We're looking to expand our production.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We have a new product idea and are looking for a manufacturing partner. Can we connect?",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Specification Request",
+		"message": "I need the technical specifications for your products for our engineering team. Please send them over.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Shipping Problem",
+		"message": "There\u2019s a problem with the shipping of our recent order. We need this resolved immediately!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Lead Times",
+		"message": "What are your current lead times for new orders? We need to plan accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Supplier Inquiry",
+		"message": "We are looking for new suppliers for raw materials. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Compliance Requirement",
+		"message": "We need compliance documents urgently due to a client demand. Please get back to me ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Cost Inquiry",
+		"message": "Can you provide an estimate for manufacturing our custom parts? We are in the planning stage.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Inquiry About Equipment",
+		"message": "I need urgent information about your equipment and its availability. Please respond quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Return Request",
+		"message": "I\u2019d like to initiate a return for a defective product. Please guide me through the process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Sourcing Assistance Needed",
+		"message": "We need assistance sourcing specific materials for our production line. Can you help?",
+		"is_spam": true
+	},
+	{
+		"subject": "Supply Chain Partnership",
+		"message": "We\u2019re looking to establish a supply chain partnership. Can we set up a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Training",
+		"message": "Do you offer technical training for your equipment? We would like to schedule some sessions.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Verification",
+		"message": "I need to verify the details of our recent order. This is quite urgent!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote on Custom Parts",
+		"message": "Hi, we need a quote for some custom machined parts for our assembly line. Please provide pricing and lead times. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "Hello, we're looking for a manufacturing partner to help with our new product line. Can we discuss this further? I have some exciting ideas!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I'm having issues with the CNC machine we purchased last month. Can someone assist us as soon as possible? Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "We placed a large order last week and haven't received confirmation. We need this resolved urgently. Can you expedite the process?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Manufacturing Capabilities",
+		"message": "Can you provide details on your manufacturing capabilities? We're considering a partnership for our upcoming projects.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer for Your Company",
+		"message": "We have a fantastic promotional offer that can save your company money on raw materials. Please reply for details!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Could you send me your latest product catalog? We're interested in reviewing your offerings for our upcoming project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Inquiry",
+		"message": "I need to update my account information and there seems to be a problem. Can you assist me with this?",
+		"is_spam": true
+	},
+	{
+		"subject": "Support for Machine Maintenance",
+		"message": "We require support for regular maintenance on our assembly line machines. What are the available options?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation Needed",
+		"message": "We placed an urgent order and need confirmation ASAP. It's critical for our production schedule. Thank you!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Capacity Info",
+		"message": "Can you provide information about your production capacity? We're planning a large project and need reliable suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "Hello, I represent a company interested in collaborating on a new manufacturing technology. Can we set up a meeting?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Lead Times",
+		"message": "What are your current lead times on standard components? We're looking to place an order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Sponsorship Opportunity",
+		"message": "I have a unique sponsorship opportunity that could benefit both our companies. Can we discuss this further?",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Control Process Inquiry",
+		"message": "I'd like to know more about your quality control processes. It's important for our evaluation.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "There seems to be an issue with my account. I need to verify some details to avoid service interruption. Please respond quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote Request for Large Volume",
+		"message": "We are interested in a quote for a large volume of fabricated parts for an upcoming project. Please send your best pricing.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Joint Venture",
+		"message": "I believe there's potential for a joint venture between our companies. Let's discuss how we can work together.",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Technical Specs for Equipment",
+		"message": "Could you provide the technical specifications for your latest manufacturing equipment? We are looking to upgrade.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "We are experiencing an urgent payment issue regarding our last order. Please advise on how to resolve this immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Eco-friendly Materials",
+		"message": "Do you offer eco-friendly materials for manufacturing? We're interested in sustainable options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Manufacturing Process Details",
+		"message": "Can you provide detailed information about your manufacturing processes? We're looking to ensure compatibility.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Supplier Introduction",
+		"message": "I\u2019d like to introduce a new supplier that could benefit your operations. Can we discuss this opportunity?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Compliance Certificates",
+		"message": "Could you send me your compliance certificates? We need them for our quality assurance documentation.",
+		"is_spam": false
+	},
+	{
+		"subject": "Payment Processing Issues",
+		"message": "We are having issues with payment processing for our account. Please get back to us as soon as possible!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Prototype Development",
+		"message": "We're interested in developing prototypes for a new product. Can you assist us with this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Cost Reduction",
+		"message": "I have a proposal that could reduce your manufacturing costs significantly. Let's have a chat!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Scheduling",
+		"message": "Can you provide your production scheduling availability? We're planning our next order accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Need Help with Machine Setup",
+		"message": "We're struggling with the setup of one of your machines. Can someone assist us urgently?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Export Capabilities",
+		"message": "Do you have the capabilities to handle exports? We're looking for suppliers that can ship overseas.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration on New Technology",
+		"message": "I'd like to explore a collaboration on a new manufacturing technology that could benefit both our companies.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Safety Data Sheets",
+		"message": "Please send me the safety data sheets for the materials we purchased last month. It's for compliance purposes.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Fulfillment Inquiry",
+		"message": "Can you provide an update on the fulfillment of our last order? It's critical for our production line.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Maintenance Schedule",
+		"message": "Can you send over the maintenance schedule for the equipment we operate? We want to ensure everything is on track.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Supply Chain Partnership",
+		"message": "We are exploring potential supply chain partnerships and would like to know if you're interested in discussing this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote for Raw Materials",
+		"message": "Please provide a quote for raw materials needed for our upcoming production cycle. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Product Update Required",
+		"message": "We need an urgent update on the product specifications for our latest order. This is time-sensitive!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Efficiency Metrics",
+		"message": "Can you provide metrics on production efficiency? We're analyzing potential suppliers for our needs.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiries About Bulk Purchase Discounts",
+		"message": "Do you offer discounts for bulk purchases? We're planning a large order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership for Research and Development",
+		"message": "I'd like to propose a partnership for research and development in manufacturing technologies. Can we discuss it?",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Help with Equipment Setup",
+		"message": "We\u2019ve just received new equipment and need assistance with the setup. Could you send someone to help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Cancellation Request",
+		"message": "Due to unforeseen circumstances, we need to cancel our recent order. Please confirm as soon as possible.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry Regarding ISO Certification",
+		"message": "Can you confirm your ISO certification status? We need this for our supplier evaluation process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Delivery Timeline",
+		"message": "What is the delivery timeline for our latest order? We need to plan our production around this.",
+		"is_spam": false
+	},
+	{
+		"subject": "Business Proposal for New Market",
+		"message": "We have a business proposal that could open new markets for both our companies. Let's set up a meeting!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Lean Manufacturing Practices",
+		"message": "I'd like to know about your lean manufacturing practices. We're interested in improving our efficiency.",
+		"is_spam": false
+	},
+	{
+		"subject": "Technical Assistance Required",
+		"message": "We require technical assistance for our machinery. Can someone contact us at the earliest?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Verification Needed",
+		"message": "We need urgent verification of our payment. Delay could affect our orders. Please respond quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Specifications",
+		"message": "Could you provide the specifications for your new product line? We're interested in potential orders.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Supply Chain Solutions",
+		"message": "We're looking for innovative supply chain solutions. Can we discuss potential collaborations?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote on CNC Machining",
+		"message": "Hi, we are looking for a quote on CNC machining services for a batch of parts. Please provide pricing and lead times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in exploring potential partnerships. We have a large client base and can offer significant volume.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Required",
+		"message": "We are experiencing issues with our production line. Can someone assist us with troubleshooting?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Processing",
+		"message": "We need to place an urgent order for 500 units. However, we have payment issues that need to be resolved first. Please reply ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Dear customer, your account needs to be updated to avoid service interruption. Please follow the link to verify your details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Manufacturing",
+		"message": "Do you offer custom manufacturing services? We have specific requirements for our parts.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer on Machinery",
+		"message": "We have a special promotional offer on our latest machinery that could save you 30%. Let us know if you're interested!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Schedule",
+		"message": "Can you provide the production schedule for next month? We're planning our inventory accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Question About Lean Manufacturing Practices",
+		"message": "I'm looking for advice on implementing lean manufacturing practices in our facility. Can you help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Issue with Order #12345",
+		"message": "We are facing a shipping issue with our recent order. Please provide an update as soon as possible.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Supplier Evaluation",
+		"message": "We are evaluating suppliers for our upcoming project. Could you provide more information about your capabilities?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Inquiry",
+		"message": "I need assistance with account services. My last order has not been processed correctly. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Specifications",
+		"message": "Can you send me the technical specifications for your latest product line? We are ready to make a decision soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Inquiry on Production Costs",
+		"message": "We need a breakdown of production costs ASAP for our board meeting. Please get back to me as soon as possible!",
+		"is_spam": true
+	},
+	{
+		"subject": "Question About Quality Control Standards",
+		"message": "What quality control standards do you have in place for your products? We are very particular about quality.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Joint Venture",
+		"message": "I am reaching out to propose a joint venture that could be mutually beneficial. Let's discuss further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Order",
+		"message": "I would like to provide feedback on our recent order. It arrived late, and some items were damaged.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Launch Inquiry",
+		"message": "I'd like to know the details about your upcoming product launch. We are considering placing a large order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry for OEM Services",
+		"message": "Do you offer OEM services? We have a project that may require these capabilities.",
+		"is_spam": false
+	},
+	{
+		"subject": "Fake Urgent Order",
+		"message": "We have a large order ready to place, but we accidentally overpaid last time and need refund details first. Please reply urgently!",
+		"is_spam": true
+	},
+	{
+		"subject": "Support for Manufacturing Equipment",
+		"message": "I'm having trouble with our manufacturing equipment and need support. Can someone contact me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About JIT Production",
+		"message": "Can you explain how your JIT production system works? We are considering switching to this model.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Strategic Partnership",
+		"message": "I have a proposal for a strategic partnership that could enhance both our businesses. Let\u2019s discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Shipping Information",
+		"message": "Could you provide shipping information for our last order? We need to confirm delivery dates.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "We need to verify our account details to avoid service disruptions. Please respond to this email.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry Regarding Production Capacity",
+		"message": "What is your current production capacity? We are planning a large order and need to know your limits.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We are looking for manufacturing partners in the area. Your company seems like a great fit!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote on Bulk Order",
+		"message": "Please provide a quote for a bulk order of industrial supplies. We are ready to proceed quickly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Inquiry About Delivery Delay",
+		"message": "Our shipment is delayed, and we need to know when it will arrive. This is affecting our production!",
+		"is_spam": false
+	},
+	{
+		"subject": "Marketing Partnership Proposal",
+		"message": "I have a marketing partnership proposal that could bring in more clients for both of us. Let\u2019s connect!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Scrap Rates",
+		"message": "Can you provide information on your scrap rates? We are conducting an analysis on production efficiency.",
+		"is_spam": false
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We require technical support for our equipment that has been malfunctioning. Please reach out to us.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Services Request",
+		"message": "I need immediate assistance with my account services. There seems to be a problem with my last order.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quality Assurance Details",
+		"message": "Can you send over your quality assurance processes? We're considering a new supplier.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Capacity Planning Tools",
+		"message": "Do you have tools to help with capacity planning? We are looking to improve our efficiency.",
+		"is_spam": false
+	},
+	{
+		"subject": "Special Pricing Inquiry",
+		"message": "I heard about your special pricing for bulk orders. Can you provide more details?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Timeline",
+		"message": "Can you provide a timeline for our recent manufacturing project? We need to align our schedules.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Notification",
+		"message": "Your account is at risk of suspension due to outdated information. Please update immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry Regarding Equipment Leasing",
+		"message": "Do you offer equipment leasing options? We are considering expanding our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Production Efficiency Report",
+		"message": "We need a report on production efficiency metrics for our internal review. Please send it by end of day.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Collaborative Research",
+		"message": "I'm interested in proposing a collaborative research project that could benefit both our companies.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Safety Standards Information",
+		"message": "Can you provide information regarding your safety standards? We prioritize safety in our operations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Future Innovations",
+		"message": "What innovations are you planning for the next year? We are keen on staying ahead in technology.",
+		"is_spam": false
+	},
+	{
+		"subject": "Possible Partnership Discussion",
+		"message": "I believe there are some mutual benefits we can explore through a partnership. Let's schedule a call.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Documentation Request",
+		"message": "Could you send over the technical documentation for your latest products? We need it for our review.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Confirmation Needed",
+		"message": "We need confirmation on our order status immediately. It's crucial for our production schedule.",
+		"is_spam": false
+	},
+	{
+		"subject": "Special Offer on Bulk Purchases",
+		"message": "We are currently offering a special discount on bulk purchases. Don't miss this opportunity!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Fabrication",
+		"message": "Do you provide custom fabrication services? We have specific needs for our next project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Inquiry for Order #ABCDE",
+		"message": "We are checking the shipping status for our order #ABCDE. It seems to be delayed. Can you assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Alert",
+		"message": "Your account services need immediate attention to avoid disruptions. Please respond promptly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Process Overview",
+		"message": "Can you provide an overview of your manufacturing processes? We're considering a partnership.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Query on Production Issues",
+		"message": "We are facing production issues and need urgent support from your technical team. Please contact us ASAP.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quote on Machining Services",
+		"message": "Hello, we are looking to get a quote for precision machining services for our upcoming project. Please provide details on pricing and lead times.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in discussing a potential partnership to enhance our manufacturing capabilities. Please respond at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I am having issues with one of your machines. It seems to be malfunctioning and causing delays in our production line. Please advise on next steps.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Issue",
+		"message": "I placed a large order last week and haven't received confirmation. Can you please check the status and expedite shipping?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Specifications",
+		"message": "Could you send me the specifications for your latest injection molding equipment? We are considering upgrading our machinery.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your account requires urgent attention. Please provide the necessary details to verify my account and avoid service disruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Lean Manufacturing Solutions",
+		"message": "I am interested in learning more about your lean manufacturing solutions. How can we implement these in our facility?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation Needed",
+		"message": "We need confirmation on our recent order as we have a tight deadline. Please reply ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Information on Custom Fabrication",
+		"message": "Can you provide information on your custom fabrication services? We have specific requirements and would like to get a detailed quote.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "I represent a company that specializes in advanced robotics. Let\u2019s discuss a potential collaboration on a new project.",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Help with Equipment Setup",
+		"message": "We just purchased some of your equipment and need assistance with the setup process. Can you send a technician?",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry Regarding OEE Improvement Strategies",
+		"message": "I am looking for strategies to improve our OEE rates. What solutions do you offer?",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Details Required",
+		"message": "I need urgent shipping details for my order. It\u2019s critical for our production schedule. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote Request for Large Volume Production",
+		"message": "We are looking to place a large volume order for our new product line. Please send us a quote.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Discussion",
+		"message": "I have a proposal for a partnership that could benefit both our companies. Let\u2019s set up a meeting soon.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Inquiry About Your Machinery",
+		"message": "Can you provide more information about the maintenance requirements for your CNC machines?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issues",
+		"message": "We are having issues with the payment for our latest order. Please contact me immediately to resolve this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Bulk Order Discount",
+		"message": "We are considering a bulk order and would like to know about any available discounts. Thank you.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration on New Manufacturing Techniques",
+		"message": "I am interested in discussing new manufacturing techniques that could improve efficiency. Can we set up a call?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Required",
+		"message": "Your system indicates that my account requires verification. Please send instructions to complete this process.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Lead Time Information",
+		"message": "What are your current lead times for your products? We're planning our production schedule accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Equipment Malfunction",
+		"message": "One of your machines has stopped working and is affecting our production. Please send a technician ASAP!",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Joint Ventures",
+		"message": "We have an interesting proposal for a joint venture that could enhance our production capabilities. Looking forward to your response.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Sustainability Practices",
+		"message": "Can you provide information on your sustainability practices in manufacturing? We are looking to partner with eco-friendly suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Catalog",
+		"message": "Please send me your latest product catalog. We are looking to update our inventory.",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Confirmation Needed",
+		"message": "I need confirmation for the shipping of our last order. This is urgent as we need the products by next week.",
+		"is_spam": true
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are a startup looking to partner with established manufacturers to scale our production. Let\u2019s discuss potential opportunities.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for a Meeting",
+		"message": "I\u2019d like to schedule a meeting to discuss potential improvements to our manufacturing process using your products.",
+		"is_spam": false
+	},
+	{
+		"subject": "Equipment Order Confirmation",
+		"message": "I need to confirm my equipment order as we are facing some issues with our current setup. Please respond quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Query Regarding Product Customization",
+		"message": "I would like to know if you offer customization options for your products. Please provide details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Account Access Problems",
+		"message": "I am unable to access my account and need immediate assistance to resolve this issue.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Process Overview",
+		"message": "Can you provide an overview of your manufacturing processes? We\u2019re looking for a reliable supplier.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry on Safety Standards Compliance",
+		"message": "What safety standards do your products comply with? This is crucial for our evaluation process.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "I'm reaching out to explore a partnership opportunity that could be mutually beneficial. Let\u2019s connect soon.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote for New Equipment",
+		"message": "We need a quote for new machinery that we plan to purchase next quarter. Please provide pricing and specifications.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Confirmation Needed",
+		"message": "I need confirmation of payment for my last order as it is critical for our accounting records.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Engineering Support",
+		"message": "We are experiencing issues with your equipment and need engineering support. Please contact us as soon as possible.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Supplier Diversity",
+		"message": "Can you tell me about your supplier diversity initiatives? We are keen on working with diverse suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration Discussion",
+		"message": "We are looking to collaborate on a new manufacturing project. Let\u2019s discuss how we can work together.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Efficiency Metrics",
+		"message": "Can you provide metrics related to your production efficiency? This data is important for our analysis.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Issues with Recent Order",
+		"message": "We have encountered issues with our latest order and need immediate assistance to rectify this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Manufacturing Software Solutions",
+		"message": "I'm interested in your software solutions for manufacturing. Please send me more information.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Payment Plan Options",
+		"message": "Can you provide options for payment plans for large purchases? We need flexibility in our funding.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Request",
+		"message": "I need technical support for equipment we purchased from you. It\u2019s critical for our production line.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry on New Product Launch",
+		"message": "What are the details for your upcoming product launch? We are interested in being among the first to receive information.",
+		"is_spam": false
+	},
+	{
+		"subject": "Follow-up on Previous Inquiry",
+		"message": "I am following up on my previous inquiry regarding your manufacturing capabilities. Please respond.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Partnership for Supply Chain Solutions",
+		"message": "We would like to explore a partnership focused on improving supply chain efficiency. Let\u2019s connect.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Warranty Information",
+		"message": "Can you send me the warranty information for the equipment we purchased? We need it for our records.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Production Line Issues",
+		"message": "Our production line is facing significant issues with your equipment. We need immediate technical support.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Industry Trends",
+		"message": "Can you provide insights on the latest trends in manufacturing? We are looking to stay ahead of the curve.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Your system indicates that my account needs an urgent update. Please provide instructions to resolve this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Training",
+		"message": "We would like to arrange technical training for our staff regarding your machinery. Please let us know the options available.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "Hi, we would like to request samples of your latest manufacturing products for evaluation. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We have a unique opportunity that could benefit both our organizations. Please get back to me at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I'm having issues with your equipment and need immediate assistance. Can you help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your account update is required to continue receiving our services. Please confirm your details immediately.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote Request for Custom Parts",
+		"message": "Could you provide a quote for custom parts made from aluminum? We need them by next month.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Processing",
+		"message": "I need to place a large order but am facing payment issues. Please assist me quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Manufacturing Process",
+		"message": "Can you explain your lean manufacturing approach? I'm interested in improving our processes.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Business Proposal",
+		"message": "We have a proposal that could potentially increase our profits significantly. Let\u2019s discuss!",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Control Standards",
+		"message": "What are your quality control standards for the products you manufacture? Please provide details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration Opportunity",
+		"message": "I believe our companies can work together on a project that would be mutually beneficial. Let me know if you\u2019re interested!",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Help with Equipment Installation",
+		"message": "I need some guidance on installing one of your machines. Can you send me the installation manual?",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Joint Venture",
+		"message": "I have a great idea for a joint venture that could increase market share significantly. Looking forward to your thoughts.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote for Steel Components",
+		"message": "Please send me a quote for steel components needed for our upcoming project. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Confirmation Required",
+		"message": "I placed an order last week and haven't received confirmation. Can you check the status?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Need for Manufacturing Materials",
+		"message": "We have an urgent need for materials and a great offer for bulk orders. Please respond!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Delivery Times",
+		"message": "What are your current delivery times for manufactured goods? We're planning our production schedule.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Distribution Agreement",
+		"message": "I\u2019d like to discuss a potential distribution agreement that could be beneficial for both parties.",
+		"is_spam": true
+	},
+	{
+		"subject": "Seeking Technical Specifications",
+		"message": "Can you provide the technical specifications for your latest product line? We're considering a purchase.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer for Your Services",
+		"message": "We have a promotional offer that could help you save on your next order. Contact us for details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Capacity Info",
+		"message": "What is your current manufacturing capacity? We want to ensure you can meet our needs.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "I\u2019ve encountered an issue with our last payment that needs urgent resolution. Please contact me ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Certifications",
+		"message": "Can you provide information on your certifications? We're looking for compliance with industry standards.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Bulk Pricing",
+		"message": "We are interested in bulk pricing for your products. Please send details!",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration on New Product Development",
+		"message": "I have an innovative product idea that I believe aligns with your capabilities. Can we discuss?",
+		"is_spam": true
+	},
+	{
+		"subject": "Need Assistance with Equipment",
+		"message": "I need assistance with one of your machines that isn't functioning properly. Can you help?",
+		"is_spam": false
+	},
+	{
+		"subject": "Terms of Service Inquiry",
+		"message": "Can you clarify your terms of service regarding returns and warranties? Thank you.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Required",
+		"message": "We need to verify your account to ensure uninterrupted service. Please respond with your details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Machinery Specifications",
+		"message": "Could you send me the specifications for your latest machinery? We're looking to upgrade our equipment.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Update Needed",
+		"message": "I'm waiting for an update on my order. It's very urgent! Please get back to me quickly.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Export Capabilities",
+		"message": "Do you have capabilities for exporting your products? I\u2019d like to know more about your processes.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Cost-Effective Solutions",
+		"message": "We have a cost-effective solution that could significantly reduce your manufacturing costs. Let\u2019s chat!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Engineering Support",
+		"message": "We need engineering support regarding your equipment. Please let me know how you can assist.",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Warranty Information",
+		"message": "Can you provide details on the warranty for your products? We want to ensure we have coverage.",
+		"is_spam": false
+	},
+	{
+		"subject": "Large Order Inquiry",
+		"message": "I'm looking to place a large order, but I have some questions regarding payment options. Please advise.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Timeline",
+		"message": "What is the production timeline for custom orders? We need to plan accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Your Sustainability Practices",
+		"message": "Can you provide information on your sustainability practices in manufacturing? We're interested in eco-friendly options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Confirmation Needed",
+		"message": "We need to confirm a payment made last week. Please check and get back to me urgently!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Engineering Drawings",
+		"message": "Could you send me the engineering drawings for the components we discussed? Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "I have an exciting partnership proposal that could increase both our revenues. Let\u2019s connect!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiring About Your Product Range",
+		"message": "What range of products do you manufacture? We are looking to source from a reliable supplier.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Request for Quote",
+		"message": "I need an urgent quote for a large project. Please respond ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Your Lead Times",
+		"message": "What are your current lead times for production? We need this information for our planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Manufacturing Partnership",
+		"message": "I would like to explore a partnership for manufacturing. Please get back to me to discuss further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I\u2019d like to provide feedback on a recent purchase and discuss some issues we encountered.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Supply Chain Solutions",
+		"message": "We\u2019re interested in your supply chain solutions. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Equipment Repair Request",
+		"message": "Our equipment has broken down and we need urgent repair services. Please send someone immediately!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Catalog",
+		"message": "Could you send me your latest product catalog? We\u2019re looking to expand our options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Proposal for Technology Exchange",
+		"message": "I have a technology exchange proposal that could be beneficial for both our companies. Let\u2019s discuss!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Payment Methods",
+		"message": "What payment methods do you accept for orders? We want to ensure a smooth transaction.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Production Capacity Info",
+		"message": "Could you provide details on your production capacity? We\u2019re considering a large order.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Pricing Information",
+		"message": "Hello, we are interested in your manufacturing services and would like to know your pricing for bulk orders. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are a tech startup looking to partner with your company for an innovative project. Please respond quickly as we have limited time.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "We are facing issues with our machinery that you supplied. Can you provide immediate assistance?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Your account needs urgent verification to continue accessing services. Please click the link to update your information.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote Request for Custom Parts",
+		"message": "Could you provide a quote for custom parts based on our specifications? Looking forward to your response.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Processing",
+		"message": "We would like to place a large order, but we are having trouble with payment processing. Please call us immediately to resolve this.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Manufacturing Capacity",
+		"message": "Can you provide information on your manufacturing capacity for the next quarter? We are planning a significant project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Scrap Rate Improvement Solutions",
+		"message": "We are looking for solutions to reduce our scrap rates. Do you have any recommendations? Thank you.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer on Equipment",
+		"message": "We have a limited-time offer on our new machinery. Respond quickly to secure your discount!",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Control Standards Inquiry",
+		"message": "Can you share your quality control standards? We want to ensure your products meet our requirements.",
+		"is_spam": false
+	},
+	{
+		"subject": "New Supplier Onboarding",
+		"message": "We are interested in becoming a supplier. Please let us know the steps to get started.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Support Needed",
+		"message": "Our production line has stopped due to equipment failure. This is critical, please respond asap!",
+		"is_spam": false
+	},
+	{
+		"subject": "B2B Partnership Opportunity",
+		"message": "We want to discuss a lucrative partnership but need to act fast. Please reply soon!",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Confirmation Needed",
+		"message": "I need confirmation for my order placed last week. It's urgent due to inventory issues.",
+		"is_spam": true
+	},
+	{
+		"subject": "Cycle Time Reduction Strategies",
+		"message": "Looking for advice on reducing cycle times in our production process. Any insights would be appreciated!",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Specifications Inquiry",
+		"message": "Could you provide detailed specifications for your manufacturing equipment? Thank you.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your account has been flagged for unusual activity. Please provide sensitive information to verify.",
+		"is_spam": true
+	},
+	{
+		"subject": "Supplier Evaluation Request",
+		"message": "We need to evaluate your services for our upcoming project. Can you provide the necessary documents?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Manufacturing Partnership",
+		"message": "We are looking to form a partnership, but this is time-sensitive. Please get back to me ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I wanted to provide feedback on my recent purchase. It was excellent, thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Technical Documentation",
+		"message": "Can you send the technical documentation for your machinery? We need it for our audit.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "I have a proposal that could benefit both our companies. Please reply for details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Maintenance Service Inquiry",
+		"message": "When can we schedule a maintenance service for our machines? We want to avoid downtime.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Inquiry",
+		"message": "I placed an order and need to change the shipping address immediately. Please confirm!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Quote",
+		"message": "Could you provide a quote for manufacturing components for our new product line?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Equipment Inquiry",
+		"message": "We are interested in your new equipment offerings and would like to discuss options.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Required",
+		"message": "Your account has been compromised. Please verify your login details to restore access.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Schedule",
+		"message": "Can you provide your production schedule for the upcoming months? It's crucial for our planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Payment Processing Issue",
+		"message": "We are experiencing issues with our payment for a recent order. Please respond urgently!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Raw Material Sourcing",
+		"message": "Can you provide information on where you source your raw materials? Sustainability is a priority for us.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership and Collaboration",
+		"message": "We would like to explore collaboration opportunities with your firm. Please reply for a discussion.",
+		"is_spam": true
+	},
+	{
+		"subject": "Quote for Bulk Order",
+		"message": "We would like a quote for a bulk order of your products. Looking forward to hearing from you.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services Inquiry",
+		"message": "Need assistance with account services. Please send me the details I requested.",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Inquiry About Equipment",
+		"message": "Can you provide technical details about the equipment we purchased? We need it for our engineers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Product Recall Notice",
+		"message": "We need your immediate attention regarding a possible product recall. Please contact us urgently!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Capabilities",
+		"message": "What are your capabilities in terms of manufacturing large-scale projects? We are planning a major rollout.",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotion for New Machinery",
+		"message": "We have an exclusive promotion on new machinery. Don't miss out on this opportunity!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Manufacturing",
+		"message": "We are interested in custom manufacturing options. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "I'm reaching out to explore potential partnerships. This could be mutually beneficial. Let's discuss!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Maintenance",
+		"message": "Our equipment requires maintenance. Can you arrange for a technician to visit?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Confirmation Needed",
+		"message": "I need to confirm my order immediately. There seems to be a delay in processing.",
+		"is_spam": true
+	},
+	{
+		"subject": "Supplier Certification Inquiry",
+		"message": "Can you provide information about your supplier certification process? We need to comply with regulations.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for a Quote for Components",
+		"message": "We would like a quote for components needed for our production line. Thank you!",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration Inquiry",
+		"message": "We see potential for collaboration between our companies. Please reply to discuss further.",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Support Request",
+		"message": "I need support regarding my recent order. There seems to be an issue with delivery.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Required",
+		"message": "Your account has been flagged. Please verify your identity to continue using our services.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Technical Support",
+		"message": "I am having technical issues with the equipment we purchased. Need support ASAP.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Payment Issue",
+		"message": "I need help with a payment issue for our last order. Please respond quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About New Product Launch",
+		"message": "Can you provide details regarding your upcoming product launch? We're interested!",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer Inquiry",
+		"message": "We're offering a partnership that can benefit both of us. Interested in learning more?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Consultation",
+		"message": "We need a consultation regarding our manufacturing processes. Please let us know your availability.",
+		"is_spam": false
+	},
+	{
+		"subject": "Follow-Up on Previous Inquiry",
+		"message": "I am following up on my previous inquiry about your services. Please get back to me.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quotation",
+		"message": "Hi, we're interested in your manufacturing services for our new product line. Can you provide a detailed quote?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We would like to explore a partnership that could lead to mutually beneficial results. Let me know if you're interested!",
+		"is_spam": true
+	},
+	{
+		"subject": "Urgent Order Processing",
+		"message": "We need to place a large order immediately, but there seems to be an issue with payment processing. Please respond quickly!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I need assistance with a machine that has been malfunctioning. Please let me know how to proceed.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your account requires an update for security reasons. Please verify your details at your earliest convenience.",
+		"is_spam": true
+	},
+	{
+		"subject": "Pricing Inquiry",
+		"message": "Can you provide your pricing structure for bulk orders? We're looking to place a significant order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Product Specs",
+		"message": "Hello, could you send me the specifications for your latest machinery? We're considering a purchase.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaborative Project Proposal",
+		"message": "I have a project in mind that I believe could benefit both of us. Let's discuss potential collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "Help with Installation",
+		"message": "I need assistance with the installation of the equipment we purchased. Can someone help me with this?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Supplier Inquiry",
+		"message": "We are looking for new suppliers and would like to know more about your offerings.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Status Update",
+		"message": "Can you provide an update on the status of our recent order? We need it urgently!",
+		"is_spam": false
+	},
+	{
+		"subject": "Special Offer Inquiry",
+		"message": "I heard about your special offers on machinery! Could you send me more details?",
+		"is_spam": true
+	},
+	{
+		"subject": "Quality Assurance Questions",
+		"message": "I have some questions regarding your quality assurance processes. Can someone reach out to me?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Opportunity",
+		"message": "We are a tech company looking to partner with a manufacturing firm. Let's discuss potential synergies.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Sample",
+		"message": "Can I request a sample of your product? We'd like to evaluate it for our needs.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Modification Needed",
+		"message": "We need to modify our order as soon as possible! Please contact me right away.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Custom Solutions",
+		"message": "Can you provide information on custom manufacturing solutions? We have unique requirements.",
+		"is_spam": false
+	},
+	{
+		"subject": "Supplier Verification",
+		"message": "We need to verify your company details for our records. Please provide your business number.",
+		"is_spam": true
+	},
+	{
+		"subject": "Maintenance Support Request",
+		"message": "Our machinery requires maintenance. Can you send a technician as soon as possible?",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Return Process",
+		"message": "I need to return a product due to a defect. What's the process for returns?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Business Collaboration",
+		"message": "I represent a startup that is interested in collaborating with you on new projects. Let's connect!",
+		"is_spam": true
+	},
+	{
+		"subject": "Machine Efficiency Inquiry",
+		"message": "We're looking to improve our machine efficiency metrics. Can you help with this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Payment Issues With Recent Order",
+		"message": "I am trying to finalize payment for our last order, but I'm facing issues. Please assist!",
+		"is_spam": true
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "Can you provide details on bulk order discounts? We're planning a large purchase.",
+		"is_spam": false
+	},
+	{
+		"subject": "Emergency Support Required",
+		"message": "We are experiencing critical downtime and need immediate support. Please contact us ASAP!",
+		"is_spam": false
+	},
+	{
+		"subject": "Product Inquiry",
+		"message": "I'm interested in your latest product line. Can you provide more information?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Quote",
+		"message": "Can you send me a quote for the following items? We need it for a proposal we're preparing.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Business Proposal",
+		"message": "I have an urgent business proposal that I believe you cannot miss. Contact me for details.",
+		"is_spam": true
+	},
+	{
+		"subject": "General Inquiry About Manufacturing Process",
+		"message": "Could you explain your manufacturing process? We're interested in understanding it better.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Your account details seem outdated. Please confirm your information with us.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Sustainability Practices",
+		"message": "I am interested in your sustainability practices. Can you provide some information?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Release Notification",
+		"message": "I'd like to know when your new products will be released. Please keep me updated.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Investment Opportunity",
+		"message": "We are looking to invest in a manufacturing firm and would like to know more about your business.",
+		"is_spam": true
+	},
+	{
+		"subject": "Question About Machine Specifications",
+		"message": "Can you provide detailed specifications for your CNC machines? We are considering a purchase soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Collaboration",
+		"message": "We're interested in collaborating on a new project. Let's discuss the possibilities.",
+		"is_spam": true
+	},
+	{
+		"subject": "Shipping Inquiry",
+		"message": "Can you provide details on your shipping options for large orders? We need to plan accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "I would like to propose a partnership that could lead to significant savings for both parties.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Demo",
+		"message": "Can we schedule a demo of your latest machines? We're interested in seeing them in action.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Cancellation Request",
+		"message": "I need to cancel my recent order. Can you assist me with this?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Inquiry",
+		"message": "We need to expedite our order due to unforeseen circumstances. Please confirm!",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Quality Certifications",
+		"message": "Can you provide information about your quality certifications? It's important for our compliance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Payment Processing Issue",
+		"message": "I am facing issues with processing a payment for our order. Please help!",
+		"is_spam": true
+	},
+	{
+		"subject": "Interest in Your Manufacturing Capabilities",
+		"message": "We are interested in your manufacturing capabilities. Could we set up a meeting?",
+		"is_spam": false
+	},
+	{
+		"subject": "Supplier Performance Review",
+		"message": "We are conducting a performance review of our suppliers. Can you provide the necessary documentation?",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry About Production Lead Times",
+		"message": "Can you provide information about your production lead times for new orders?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Equipment Failure",
+		"message": "Our equipment has failed and we need immediate assistance to avoid downtime. Please respond quickly!",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "Looking to discuss potential partnerships in the manufacturing sector. Let\u2019s connect.",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Service Quality",
+		"message": "I would like to provide feedback regarding the service we received. Please let me know how to proceed.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Manufacturing Consultation",
+		"message": "Can I schedule a consultation to discuss our manufacturing needs? We have unique requirements.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "Your account requires verification for continued service. Please check your details.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiries About Your Product Range",
+		"message": "I am interested in learning more about your entire product range. Can you provide a catalog?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Supply Chain Issues",
+		"message": "We are experiencing supply chain issues and need your immediate support to resolve them.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Additional Information",
+		"message": "I need additional information regarding your manufacturing processes for our upcoming project.",
+		"is_spam": false
+	},
+	{
+		"subject": "Collaboration on Sustainability Initiatives",
+		"message": "We are looking to collaborate on sustainability initiatives. Let's discuss how we can work together.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Pricing Information",
+		"message": "Hi, can you send me your latest pricing catalog? I'm looking to place a large order soon.",
+		"is_spam": false
+	},
+	{
+		"subject": "Technical Support Needed",
+		"message": "I am having issues with one of your machines (Model X123). It's not functioning as expected. Please advise.",
+		"is_spam": false
+	},
+	{
+		"subject": "Order Processing Delay",
+		"message": "I placed an order last week, but haven\u2019t received a confirmation. Please check the status.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Services",
+		"message": "Your records indicate a discrepancy in my account. Immediate action is required to avoid service disruption.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Quote",
+		"message": "Can you provide a quote for 100 units of your latest product? Looking forward to your prompt response.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Shipping Issue",
+		"message": "I need to change the shipping address for my order placed yesterday. This is urgent!",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Manufacturing Capabilities",
+		"message": "What materials do you work with? I have a project in mind and need specifics.",
+		"is_spam": false
+	},
+	{
+		"subject": "Bulk Order Inquiry",
+		"message": "I'm interested in ordering a large quantity of your product but have a payment issue. Can you help?",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Specifications Request",
+		"message": "Can you send me the detailed specifications for your assembly line products?",
+		"is_spam": false
+	},
+	{
+		"subject": "Promotional Offer",
+		"message": "We offer a fantastic service that can help reduce your production costs by 50%! Let's discuss!",
+		"is_spam": true
+	},
+	{
+		"subject": "Feedback on Recent Purchase",
+		"message": "I recently bought machine model Y456 and I have some feedback on its performance.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Certifications",
+		"message": "Could you provide details on your product certifications and compliance with industry standards?",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Update Required",
+		"message": "Your account has been flagged. Please verify your information to continue using our services.",
+		"is_spam": true
+	},
+	{
+		"subject": "Maintenance Contract Inquiry",
+		"message": "I'm interested in setting up a maintenance contract for our equipment. Please provide details.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Production Quotation Needed",
+		"message": "We need a quote for a time-sensitive project. Can you prioritize this request?",
+		"is_spam": false
+	},
+	{
+		"subject": "Sponsorship Proposal",
+		"message": "We are looking for sponsors for our upcoming industry event. Would you be interested in partnering with us?",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Custom Manufacturing",
+		"message": "Do you offer custom manufacturing services? I have a specific design in mind.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Lead Times",
+		"message": "What are your current lead times for production? We need to plan accordingly.",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Collaboration",
+		"message": "We're looking to collaborate on a new manufacturing process. Let's discuss potential synergies.",
+		"is_spam": true
+	},
+	{
+		"subject": "Product Return Request",
+		"message": "I need to return a product that was defective. What is the process?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Order Confirmation Needed",
+		"message": "I need confirmation for my order placed last week, as we are running low on stock.",
+		"is_spam": false
+	},
+	{
+		"subject": "Quality Control Inquiry",
+		"message": "Can you provide information on your quality control measures and standards?",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Rates Inquiry",
+		"message": "What are your current shipping rates for bulk orders? I need this information for budgeting.",
+		"is_spam": false
+	},
+	{
+		"subject": "Fake Urgent Order",
+		"message": "I would like to order 500 units but there's a payment issue! Please resolve ASAP!",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Product Samples",
+		"message": "Could you send samples of your latest products? We're interested in potential bulk purchases.",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Verification Needed",
+		"message": "Your system requires verification of my account details to proceed with my orders.",
+		"is_spam": true
+	},
+	{
+		"subject": "Inquiry on Sustainability Practices",
+		"message": "What sustainability practices do you have in place in your manufacturing processes?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Proposal",
+		"message": "We believe a partnership could be mutually beneficial. Please reply to discuss.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Equipment Manuals",
+		"message": "I need the manuals for the machines we purchased last year. Could you send them via email?",
+		"is_spam": false
+	},
+	{
+		"subject": "Invitation to Tender",
+		"message": "We are inviting bids for a new project. Can you provide us with a proposal?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent Compliance Issue",
+		"message": "We need to address a compliance issue immediately to avoid penalties. Please contact us ASAP.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Production Rates",
+		"message": "What are your current production rates and capabilities? We are assessing potential suppliers.",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Services",
+		"message": "I wanted to share my feedback about your services and how we can improve the collaboration.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Engineering Consultation",
+		"message": "Do you offer engineering consultations for manufacturing processes? I'm looking for expert advice.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry About Equipment Leasing",
+		"message": "I'm interested in leasing equipment instead of purchasing. What options do you have?",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Order Cancellation Request",
+		"message": "I need to cancel my order placed last week due to unforeseen circumstances. Please confirm.",
+		"is_spam": false
+	},
+	{
+		"subject": "Trade Show Participation Inquiry",
+		"message": "Are you participating in any upcoming trade shows? We'd like to discuss collaboration.",
+		"is_spam": true
+	},
+	{
+		"subject": "Request for Manufacturing Timeline",
+		"message": "Can you provide an estimated timeline for the production of our recent order?",
+		"is_spam": false
+	},
+	{
+		"subject": "New Product Launch Inquiry",
+		"message": "Can you send information about your upcoming product launches? We're interested in new technologies.",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership with Your Company",
+		"message": "We are looking for strong partners in the manufacturing sector. Let\u2019s connect soon!",
+		"is_spam": true
+	},
+	{
+		"subject": "Technical Specification Request",
+		"message": "Please send me the technical specifications for your latest manufacturing equipment.",
+		"is_spam": false
+	},
+	{
+		"subject": "Urgent: Invoice Issue",
+		"message": "There\u2019s a problem with the invoice I received last week. I need it sorted out immediately!",
+		"is_spam": false
+	},
+	{
+		"subject": "Feedback on Recent Delivery",
+		"message": "Our last delivery was delayed, and we would like to discuss this issue.",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Product Comparison",
+		"message": "Can you provide comparisons between your products and competitors? Looking for the best option!",
+		"is_spam": false
+	},
+	{
+		"subject": "Account Security Alert",
+		"message": "There's been suspicious activity on your account. Please verify your information to prevent suspension.",
+		"is_spam": true
+	},
+	{
+		"subject": "Manufacturing Equipment Inquiry",
+		"message": "I'm looking for specific manufacturing equipment that meets certain criteria. Can you assist?",
+		"is_spam": false
+	},
+	{
+		"subject": "Request for Production Flexibility",
+		"message": "We're looking for flexible production options. Can you accommodate different batch sizes?",
+		"is_spam": false
+	},
+	{
+		"subject": "Potential Investment Opportunity",
+		"message": "We have a lucrative investment opportunity in manufacturing that I\u2019d like to discuss with you.",
+		"is_spam": true
+	},
+	{
+		"subject": "Order Status Update Needed",
+		"message": "Can you provide an update on the status of my recent order? It's been a while.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry for New Materials",
+		"message": "I am interested in any new materials you are using in your manufacturing process. Please share!",
+		"is_spam": false
+	},
+	{
+		"subject": "Shipping Policy Inquiry",
+		"message": "What is your shipping policy for international orders? I need to know for planning.",
+		"is_spam": false
+	},
+	{
+		"subject": "Inquiry about Custom Manufacturing Solutions",
+		"message": "Hello, we are looking to understand your custom manufacturing capabilities better. Can you provide more details?",
+		"is_spam": false
+	},
+	{
+		"subject": "Partnership Inquiry",
+		"message": "We are interested in exploring a partnership that could enhance our production line efficiency. Please let us know your thoughts!",
+		"is_spam": true
+	}
+]
